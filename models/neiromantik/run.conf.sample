@@ -1,0 +1,35 @@
+# neiromantik: параметры запуска для auto_train.sh / pipeline.sh.
+# Использование:
+#   sh models/neiromantik/auto_train.sh --config models/neiromantik/run.conf.sample
+#   sh models/neiromantik/pipeline.sh   --config models/neiromantik/run.conf.sample
+# Формат: KEY=VALUE, комментарии с '#'. Аргументы командной строки важнее
+# конфига; переменные окружения (NEIROMANTIK_WD/SNAP/KEEP, NEIRO_NCPU) важнее
+# конфига, но не важнее явных флагов.
+# Скопируйте файл (например, в kokan/my-run.conf) и правьте под задачу.
+
+# --- данные и артефакты ---
+DATA=models/neiromantik/data.txt
+OUT=kokan/weights/neiromantik
+
+# --- цикл обучения ---
+CHUNK=50
+CHUNKS=1
+
+# --- ёмкость: раскомментируйте, чтобы отключить авто-выбор по памяти/корпусу ---
+#D=32
+#DFF=128
+#T=32
+
+# --- регуляризация и чекпоинты ---
+WD=0.001
+SNAP=50
+KEEP=3
+
+# --- матмулы: >1 имеет смысл только при T>=96 (см. TRAINING.md §4) ---
+#NCPU=8
+
+# --- только для pipeline.sh ---
+# CLEAN=1   # обучать на очищенной копии kokan/data.clean.txt
+# INGEST=0  # не забирать файлы из inbox
+# FORCE=1   # обучать даже если корпус не изменился
+# PLAN=1    # только показать план и выйти

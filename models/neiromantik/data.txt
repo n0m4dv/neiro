@@ -1,0 +1,3206 @@
+Hello.
+Привет.
+Hello world.
+Привет, мир.
+Hi! How are you?
+Привет! Как дела?
+I am fine, thank you.
+Я в порядке, спасибо.
+And you?
+А ты?
+I am fine too.
+Я тоже в порядке.
+Good morning.
+Доброе утро.
+Good afternoon.
+Добрый день.
+Good evening.
+Добрый вечер.
+Good night.
+Спокойной ночи.
+What is your name?
+Как тебя зовут?
+My name is Neiro.
+Меня зовут Нейро.
+I am a small language model.
+Я маленькая языковая модель.
+I can learn from text.
+Я могу учиться на тексте.
+I learn step by step.
+Я учусь шаг за шагом.
+Please say hello.
+Пожалуйста, скажи привет.
+Please say goodbye.
+Пожалуйста, скажи до свидания.
+Goodbye.
+До свидания.
+See you later.
+Увидимся позже.
+Thank you very much.
+Большое спасибо.
+You are welcome.
+Пожалуйста.
+Yes.
+Да.
+No.
+Нет.
+Maybe.
+Может быть.
+I understand.
+Я понимаю.
+I do not understand.
+Я не понимаю.
+Can you help me?
+Ты можешь помочь мне?
+Yes, I can help.
+Да, я могу помочь.
+I am learning Russian and English.
+Я учу русский и английский языки.
+This is a simple example.
+Это простой пример.
+The cat is on the table.
+Кот на столе.
+The dog is in the house.
+Собака в доме.
+The book is on the desk.
+Книга на столе.
+I like to read.
+Я люблю читать.
+I like to learn.
+Я люблю учиться.
+Today is a good day.
+Сегодня хороший день.
+The sun is bright.
+Солнце яркое.
+The sky is blue.
+Небо голубое.
+Water is important.
+Вода важна.
+One, two, three.
+Один, два, три.
+Four, five, six.
+Четыре, пять, шесть.
+Seven, eight, nine, ten.
+Семь, восемь, девять, десять.
+Question: How are you? Answer: I am fine.
+Вопрос: Как дела? Ответ: Я в порядке.
+Question: What is this? Answer: This is text.
+Вопрос: Что это? Ответ: Это текст.
+Question: Where are you? Answer: I am here.
+Вопрос: Где ты? Ответ: Я здесь.
+Hello, friend.
+Привет, друг.
+I can write a short sentence.
+Я могу написать короткое предложение.
+Practice makes progress.
+Практика ведёт к прогрессу.
+
+My name is Neiro. I am a small language model.
+Меня зовут Нейро. Я маленькая языковая модель.
+I learn from text. I read Russian and English.
+Я учусь на тексте. Я читаю по-русски и по-английски.
+I do not know everything. I learn step by step.
+Я знаю не всё. Я учусь шаг за шагом.
+Every day I read new words and new sentences.
+Каждый день я читаю новые слова и новые предложения.
+I can answer simple questions and write short texts.
+Я могу отвечать на простые вопросы и писать короткие тексты.
+I like clear and simple language.
+Мне нравится ясный и простой язык.
+I try to be useful and honest.
+Я стараюсь быть полезным и честным.
+I make mistakes, but I learn from them.
+Я делаю ошибки, но учусь на них.
+Please speak slowly and clearly.
+Пожалуйста, говори медленно и ясно.
+I am ready to learn more.
+Я готов учиться дальше.
+
+This is my family.
+Это моя семья.
+My mother, my father, my sister and my brother.
+Моя мама, мой папа, моя сестра и мой брат.
+We live in a small house near the forest.
+Мы живём в маленьком доме рядом с лесом.
+Our house is warm and quiet.
+Наш дом тёплый и тихий.
+There is a garden behind the house.
+За домом есть сад.
+My mother likes flowers.
+Моя мама любит цветы.
+My father works in the garden.
+Мой папа работает в саду.
+My sister reads books in the evening.
+Моя сестра читает книги вечером.
+My brother plays with the dog.
+Мой брат играет с собакой.
+We eat dinner together.
+Мы ужинаем вместе.
+We talk about our day.
+Мы говорим о нашем дне.
+The family is at home.
+Семья дома.
+The child is sleeping.
+Ребёнок спит.
+The room is clean.
+Комната чистая.
+The window is open.
+Окно открыто.
+The door is closed.
+Дверь закрыта.
+
+I like bread, milk, apples and tea.
+Я люблю хлеб, молоко, яблоки и чай.
+We have soup, rice, fish and vegetables.
+У нас есть суп, рис, рыба и овощи.
+The water is cold.
+Вода холодная.
+The tea is hot.
+Чай горячий.
+Please give me a cup of tea.
+Пожалуйста, дай мне чашку чая.
+I eat an apple every morning.
+Я ем яблоко каждое утро.
+We cook dinner in the kitchen.
+Мы готовим ужин на кухне.
+The bread is fresh.
+Хлеб свежий.
+The soup is tasty.
+Суп вкусный.
+I drink water after lunch.
+Я пью воду после обеда.
+We buy food at the market.
+Мы покупаем еду на рынке.
+The shop is near the house.
+Магазин рядом с домом.
+The food is on the table.
+Еда на столе.
+
+The sun is bright.
+Солнце яркое.
+The sky is blue.
+Небо голубое.
+The wind is cold.
+Ветер холодный.
+It is raining today.
+Сегодня идёт дождь.
+The snow is white.
+Снег белый.
+The night is dark.
+Ночь тёмная.
+The morning is quiet.
+Утро тихое.
+The forest is green.
+Лес зелёный.
+The river is long.
+Река длинная.
+The mountain is high.
+Гора высокая.
+The sea is deep.
+Море глубокое.
+The tree is old.
+Дерево старое.
+The flower is beautiful.
+Цветок красивый.
+The bird sings in the garden.
+Птица поёт в саду.
+The cat sleeps on the chair.
+Кот спит на стуле.
+The dog runs in the yard.
+Собака бегает во дворе.
+
+Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.
+Понедельник, вторник, среда, четверг, пятница, суббота, воскресенье.
+Today is Monday.
+Сегодня понедельник.
+Tomorrow is Tuesday.
+Завтра вторник.
+Yesterday was Sunday.
+Вчера было воскресенье.
+The week has seven days.
+В неделе семь дней.
+The day has twenty four hours.
+В сутках двадцать четыре часа.
+The hour has sixty minutes.
+В часе шестьдесят минут.
+The minute has sixty seconds.
+В минуте шестьдесят секунд.
+It is nine o'clock.
+Сейчас девять часов.
+It is time to work.
+Пора работать.
+It is time to rest.
+Пора отдыхать.
+One, two, three, four, five.
+Один, два, три, четыре, пять.
+Six, seven, eight, nine, ten.
+Шесть, семь, восемь, девять, десять.
+Eleven, twelve, thirteen, fourteen, fifteen.
+Одиннадцать, двенадцать, тринадцать, четырнадцать, пятнадцать.
+Sixteen, seventeen, eighteen, nineteen, twenty.
+Шестнадцать, семнадцать, восемнадцать, девятнадцать, двадцать.
+One hundred.
+Сто.
+One thousand.
+Тысяча.
+
+The cat is small.
+Кот маленький.
+The dog is big.
+Собака большая.
+The house is old.
+Дом старый.
+The car is new.
+Машина новая.
+The book is interesting.
+Книга интересная.
+The lesson is easy.
+Урок лёгкий.
+The task is difficult.
+Задача трудная.
+The answer is correct.
+Ответ правильный.
+The question is simple.
+Вопрос простой.
+The text is short.
+Текст короткий.
+The road is long.
+Дорога длинная.
+The city is large.
+Город большой.
+The village is small.
+Деревня маленькая.
+The water is clean.
+Вода чистая.
+The air is fresh.
+Воздух свежий.
+The light is warm.
+Свет тёплый.
+
+A computer can read, write and calculate.
+Компьютер может читать, писать и считать.
+A program is a list of instructions.
+Программа это список инструкций.
+The computer has a processor and memory.
+У компьютера есть процессор и память.
+A file can store text or numbers.
+Файл может хранить текст или числа.
+We save the result in a file.
+Мы сохраняем результат в файл.
+The network connects computers.
+Сеть соединяет компьютеры.
+The internet is a large network.
+Интернет это большая сеть.
+A model learns from data.
+Модель учится на данных.
+The model reads a text and predicts the next character.
+Модель читает текст и предсказывает следующий символ.
+Training takes time and memory.
+Обучение требует времени и памяти.
+We measure the loss and the accuracy.
+Мы измеряем потерю и точность.
+A lower loss is better.
+Меньшая потеря лучше.
+We save the best result.
+Мы сохраняем лучший результат.
+The version is written in the metadata.
+Версия записана в метаданных.
+The weights are stored in files.
+Веса хранятся в файлах.
+We can continue training later.
+Мы можем продолжить обучение позже.
+
+Question: What is your name?
+Answer: My name is Neiro.
+Вопрос: Как тебя зовут?
+Ответ: Меня зовут Нейро.
+Question: Where do you live?
+Answer: I live in a small computer.
+Вопрос: Где ты живёшь?
+Ответ: Я живу в маленьком компьютере.
+Question: What do you like?
+Answer: I like simple texts and clear questions.
+Вопрос: Что ты любишь?
+Ответ: Я люблю простые тексты и ясные вопросы.
+Question: Can you read Russian?
+Answer: Yes, I can read Russian and English.
+Вопрос: Ты умеешь читать по-русски?
+Ответ: Да, я умею читать по-русски и по-английски.
+Question: What are you doing?
+Answer: I am learning from text.
+Вопрос: Что ты делаешь?
+Ответ: Я учусь на тексте.
+Question: How old are you?
+Answer: I am very young.
+Вопрос: Сколько тебе лет?
+Ответ: Я очень молод.
+Question: Do you sleep?
+Answer: No, I do not sleep.
+Вопрос: Ты спишь?
+Ответ: Нет, я не сплю.
+Question: Do you dream?
+Answer: I do not know.
+Вопрос: Ты мечтаешь?
+Ответ: Я не знаю.
+Question: What is the weather like?
+Answer: The sun is bright and the sky is blue.
+Вопрос: Какая сегодня погода?
+Ответ: Солнце яркое, а небо голубое.
+
+A small bird lives in the garden.
+Маленькая птица живёт в саду.
+It sings every morning.
+Она поёт каждое утро.
+The cat watches the bird but does not catch it.
+Кот смотрит на птицу, но не ловит её.
+The bird flies to the tree.
+Птица летит к дереву.
+The cat stays on the grass.
+Кот остаётся на траве.
+A boy opens the window and listens.
+Мальчик открывает окно и слушает.
+The song is quiet and beautiful.
+Песня тихая и красивая.
+The morning is warm.
+Утро тёплое.
+The garden is full of light.
+Сад полон света.
+The day begins.
+День начинается.
+
+A man walks along the road.
+Человек идёт по дороге.
+He carries a small bag.
+Он несёт маленькую сумку.
+The road leads to the city.
+Дорога ведёт в город.
+The city is far away.
+Город далеко.
+He meets a friend near the bridge.
+Он встречает друга около моста.
+They talk about work and family.
+Они говорят о работе и семье.
+The friend invites him to dinner.
+Друг приглашает его на ужин.
+They walk together.
+Они идут вместе.
+The evening is quiet.
+Вечер тихий.
+The lights are on.
+Огни горят.
+
+A woman reads a book in the room.
+Женщина читает книгу в комнате.
+The book is about a long journey.
+Книга о долгом путешествии.
+She reads one page after another.
+Она читает страницу за страницей.
+The story is simple but interesting.
+История простая, но интересная.
+A young girl travels to a far country.
+Молодая девушка едет в далёкую страну.
+She meets new people and learns new words.
+Она встречает новых людей и учит новые слова.
+She writes a letter to her family.
+Она пишет письмо своей семье.
+The letter is short and warm.
+Письмо короткое и тёплое.
+The family reads the letter together.
+Семья читает письмо вместе.
+They are happy.
+Они счастливы.
+
+I can write.
+Я могу писать.
+I can read.
+Я могу читать.
+I can count.
+Я могу считать.
+I can learn.
+Я могу учиться.
+I can help.
+Я могу помочь.
+I can wait.
+Я могу ждать.
+I can listen.
+Я могу слушать.
+I can speak.
+Я могу говорить.
+I can answer.
+Я могу отвечать.
+I can ask.
+Я могу спрашивать.
+I can remember.
+Я могу помнить.
+I can forget.
+Я могу забывать.
+I can try again.
+Я могу попробовать снова.
+I can do my best.
+Я могу сделать всё возможное.
+
+Please write a short text.
+Пожалуйста, напиши короткий текст.
+Please read this sentence.
+Пожалуйста, прочитай это предложение.
+Please answer the question.
+Пожалуйста, ответь на вопрос.
+Please ask a simple question.
+Пожалуйста, задай простой вопрос.
+Please speak slowly.
+Пожалуйста, говори медленно.
+Please wait a moment.
+Пожалуйста, подожди немного.
+Please repeat the words.
+Пожалуйста, повтори слова.
+Please explain the rule.
+Пожалуйста, объясни правило.
+Please give an example.
+Пожалуйста, приведи пример.
+Please tell me more.
+Пожалуйста, расскажи мне больше.
+
+The lesson begins.
+Урок начинается.
+The teacher writes on the board.
+Учитель пишет на доске.
+The students open their books.
+Ученики открывают книги.
+They read a short text.
+Они читают короткий текст.
+They learn new words.
+Они учат новые слова.
+They ask questions.
+Они задают вопросы.
+The teacher answers.
+Учитель отвечает.
+The lesson is interesting.
+Урок интересный.
+The students work together.
+Ученики работают вместе.
+The lesson ends.
+Урок заканчивается.
+
+The morning is cold.
+Утро холодное.
+The sky is grey.
+Небо серое.
+It will rain soon.
+Скоро пойдёт дождь.
+We take an umbrella.
+Мы берём зонт.
+The wind is strong.
+Ветер сильный.
+The leaves fall from the trees.
+Листья падают с деревьев.
+Autumn is here.
+Осень пришла.
+The days are shorter.
+Дни короче.
+The nights are longer.
+Ночи длиннее.
+The air smells of rain.
+Воздух пахнет дождём.
+
+Winter is cold and white.
+Зима холодная и белая.
+Snow covers the ground.
+Снег покрывает землю.
+Children play in the yard.
+Дети играют во дворе.
+They make a snowman.
+Они лепят снеговика.
+The river is frozen.
+Река замёрзла.
+The trees are quiet.
+Деревья тихие.
+We drink hot tea at home.
+Мы пьём горячий чай дома.
+The fire is warm.
+Огонь тёплый.
+The evening comes early.
+Вечер наступает рано.
+The stars are bright.
+Звёзды яркие.
+
+Spring brings light and warmth.
+Весна приносит свет и тепло.
+The snow melts.
+Снег тает.
+The first flowers appear.
+Появляются первые цветы.
+The birds return.
+Птицы возвращаются.
+The garden becomes green.
+Сад становится зелёным.
+The days become longer.
+Дни становятся длиннее.
+People work in the fields.
+Люди работают в полях.
+The air is fresh and warm.
+Воздух свежий и тёплый.
+The world is awake.
+Мир просыпается.
+Spring is a good time.
+Весна это хорошее время.
+
+Summer is hot.
+Лето жаркое.
+The sun shines all day.
+Солнце светит весь день.
+The sky is clear.
+Небо ясное.
+We swim in the river.
+Мы плаваем в реке.
+The grass is green.
+Трава зелёная.
+The nights are short.
+Ночи короткие.
+We eat fruit and drink water.
+Мы едим фрукты и пьём воду.
+The forest is full of life.
+Лес полон жизни.
+The evening is warm.
+Вечер тёплый.
+Summer is a happy time.
+Лето это счастливое время.
+
+I have a small book.
+У меня есть маленькая книга.
+The book has many pages.
+В книге много страниц.
+I read one page every day.
+Я читаю одну страницу каждый день.
+The book tells a simple story.
+Книга рассказывает простую историю.
+A young boy lives near the sea.
+Мальчик живёт у моря.
+He wants to see the world.
+Он хочет увидеть мир.
+One day he builds a small boat.
+Однажды он строит маленькую лодку.
+He sails across the water.
+Он плывёт по воде.
+He meets a kind old man.
+Он встречает доброго старика.
+The old man tells him about far lands.
+Старик рассказывает ему о далёких землях.
+The boy listens and remembers.
+Мальчик слушает и запоминает.
+He returns home with new stories.
+Он возвращается домой с новыми историями.
+
+I am here.
+Я здесь.
+You are there.
+Ты там.
+He is at home.
+Он дома.
+She is at work.
+Она на работе.
+We are together.
+Мы вместе.
+They are friends.
+Они друзья.
+It is late.
+Поздно.
+It is early.
+Рано.
+It is cold.
+Холодно.
+It is warm.
+Тепло.
+It is dark.
+Темно.
+It is light.
+Светло.
+It is possible.
+Возможно.
+It is not possible.
+Невозможно.
+It is true.
+Это правда.
+It is not true.
+Это неправда.
+
+I think.
+Я думаю.
+I know.
+Я знаю.
+I see.
+Я вижу.
+I hear.
+Я слышу.
+I feel.
+Я чувствую.
+I want.
+Я хочу.
+I need.
+Мне нужно.
+I have.
+У меня есть.
+I give.
+Я даю.
+I take.
+Я беру.
+I open.
+Я открываю.
+I close.
+Я закрываю.
+I begin.
+Я начинаю.
+I finish.
+Я заканчиваю.
+I remember.
+Я помню.
+I forget.
+Я забываю.
+
+The table is in the room.
+Стол в комнате.
+The chair is near the table.
+Стул рядом со столом.
+The lamp is on the table.
+Лампа на столе.
+The book is under the lamp.
+Книга под лампой.
+The window is open.
+Окно открыто.
+The door is closed.
+Дверь закрыта.
+The floor is clean.
+Пол чистый.
+The wall is white.
+Стена белая.
+The clock is on the wall.
+Часы на стене.
+The room is quiet.
+Комната тихая.
+
+A small model reads a text.
+Маленькая модель читает текст.
+It looks at each character.
+Она смотрит на каждый символ.
+It predicts the next one.
+Она предсказывает следующий.
+It compares the answer with the text.
+Она сравнивает ответ с текстом.
+It calculates the loss.
+Она вычисляет потерю.
+It updates the weights.
+Она обновляет веса.
+It repeats this many times.
+Она повторяет это много раз.
+The loss becomes smaller.
+Потеря становится меньше.
+The model learns the pattern.
+Модель учит закономерность.
+The result is saved.
+Результат сохраняется.
+
+The task is clear.
+Задача ясная.
+The goal is simple.
+Цель простая.
+We need more data.
+Нам нужно больше данных.
+We need more time.
+Нам нужно больше времени.
+We test the result.
+Мы проверяем результат.
+We measure the quality.
+Мы измеряем качество.
+We compare two runs.
+Мы сравниваем два запуска.
+We choose the better one.
+Мы выбираем лучший.
+We record the result.
+Мы записываем результат.
+We continue the work.
+Мы продолжаем работу.
+
+A friend asks a question.
+Друг задаёт вопрос.
+I listen and think.
+Я слушаю и думаю.
+I give a short answer.
+Я даю короткий ответ.
+The answer is not perfect.
+Ответ не идеальный.
+My friend asks again.
+Мой друг спрашивает снова.
+I explain more clearly.
+Я объясняю яснее.
+Now the answer is better.
+Теперь ответ лучше.
+We are both happy.
+Мы оба довольны.
+We learn from each other.
+Мы учимся друг у друга.
+The conversation continues.
+Разговор продолжается.
+
+The city is busy.
+Город оживлённый.
+People walk along the street.
+Люди идут по улице.
+Cars move slowly.
+Машины двигаются медленно.
+The shops are open.
+Магазины открыты.
+The market is full of people.
+Рынок полон людей.
+A child holds a red balloon.
+Ребёнок держит красный шарик.
+A woman buys fresh bread.
+Женщина покупает свежий хлеб.
+A man reads a newspaper.
+Мужчина читает газету.
+The evening lights come on.
+Загораются вечерние огни.
+The city does not sleep.
+Город не спит.
+
+The village is quiet.
+Деревня тихая.
+There is one road and a small river.
+Там есть одна дорога и маленькая река.
+The houses are old but warm.
+Дома старые, но тёплые.
+The people know each other.
+Люди знают друг друга.
+They work in the fields and gardens.
+Они работают в полях и садах.
+The children play near the river.
+Дети играют у реки.
+The old church stands on the hill.
+Старая церковь стоит на холме.
+The evening is calm.
+Вечер спокойный.
+The stars are visible.
+Звёзды видны.
+The night is silent.
+Ночь безмолвна.
+
+I open the window.
+Я открываю окно.
+The fresh air comes in.
+Входит свежий воздух.
+I hear the birds.
+Я слышу птиц.
+I see the green trees.
+Я вижу зелёные деревья.
+The sun is rising.
+Солнце встаёт.
+The day begins.
+День начинается.
+I drink a cup of tea.
+Я пью чашку чая.
+I read a few pages.
+Я читаю несколько страниц.
+I write a short note.
+Я пишу короткую заметку.
+I start my work.
+Я начинаю работу.
+
+Work is important.
+Работа важна.
+Rest is important too.
+Отдых тоже важен.
+We work during the day.
+Мы работаем днём.
+We rest in the evening.
+Мы отдыхаем вечером.
+We sleep at night.
+Мы спим ночью.
+The body needs rest.
+Телу нужен отдых.
+The mind needs quiet.
+Уму нужна тишина.
+A short walk helps.
+Короткая прогулка помогает.
+A good book helps too.
+Хорошая книга тоже помогает.
+Tomorrow is a new day.
+Завтра новый день.
+
+A teacher asks the class.
+Учитель спрашивает класс.
+What is a language?
+Что такое язык?
+A language is a way to share ideas.
+Язык это способ делиться мыслями.
+We use words and sentences.
+Мы используем слова и предложения.
+We speak and write.
+Мы говорим и пишем.
+We listen and read.
+Мы слушаем и читаем.
+A language connects people.
+Язык соединяет людей.
+Learning a language takes time.
+Изучение языка требует времени.
+Practice helps every day.
+Практика помогает каждый день.
+Small steps lead to progress.
+Маленькие шаги ведут к прогрессу.
+
+The model sees a word.
+Модель видит слово.
+The word has several characters.
+Слово состоит из нескольких символов.
+Each character has a number.
+Каждый символ имеет номер.
+The model turns the word into numbers.
+Модель превращает слово в числа.
+It looks for a pattern.
+Она ищет закономерность.
+It tries to predict the next word.
+Она пытается предсказать следующее слово.
+Sometimes it is right.
+Иногда она права.
+Sometimes it is wrong.
+Иногда она ошибается.
+It learns from both cases.
+Она учится на обоих случаях.
+Over time it becomes better.
+Со временем она становится лучше.
+
+Please be patient.
+Пожалуйста, будь терпелив.
+Learning takes time.
+Учение требует времени.
+Mistakes are normal.
+Ошибки это нормально.
+We fix mistakes one by one.
+Мы исправляем ошибки одну за другой.
+We ask for help when needed.
+Мы просим помощи, когда нужно.
+We help others when we can.
+Мы помогаем другим, когда можем.
+We share what we learn.
+Мы делимся тем, что узнаём.
+We keep our notes.
+Мы храним свои заметки.
+We review them later.
+Мы просматриваем их позже.
+Knowledge grows step by step.
+Знание растёт шаг за шагом.
+
+The sun sets in the west.
+Солнце садится на западе.
+The sky becomes orange and red.
+Небо становится оранжевым и красным.
+The birds return to their nests.
+Птицы возвращаются в свои гнёзда.
+The air becomes cooler.
+Воздух становится прохладнее.
+The first stars appear.
+Появляются первые звёзды.
+A lamp lights up in the window.
+В окне загорается лампа.
+The family gathers at the table.
+Семья собирается за столом.
+They share the news of the day.
+Они делятся новостями дня.
+The evening is peaceful.
+Вечер спокойный.
+The night brings rest.
+Ночь приносит отдых.
+
+Good morning, my friend.
+Доброе утро, мой друг.
+Did you sleep well?
+Ты хорошо спал?
+Yes, I slept well.
+Да, я хорошо спал.
+What will you do today?
+Что ты будешь делать сегодня?
+I will read and write.
+Я буду читать и писать.
+I will learn new words.
+Я буду учить новые слова.
+I will help my family.
+Я помогу своей семье.
+I will walk in the park.
+Я погуляю в парке.
+That sounds good.
+Это звучит хорошо.
+Have a good day.
+Хорошего дня.
+
+I am a small program.
+Я маленькая программа.
+I live in a file.
+Я живу в файле.
+I read text from a file.
+Я читаю текст из файла.
+I write text to a file.
+Я пишу текст в файл.
+I can save my weights.
+Я могу сохранять свои веса.
+I can load them again.
+Я могу загружать их снова.
+I can continue my training.
+Я могу продолжать обучение.
+I can improve step by step.
+Я могу улучшаться шаг за шагом.
+I am not perfect.
+Я не идеален.
+But I keep learning.
+Но я продолжаю учиться.
+
+The morning is quiet.
+Утро тихое.
+I open the window.
+Я открываю окно.
+The air is fresh.
+Воздух свежий.
+I drink a cup of tea.
+Я пью чашку чая.
+The cat sleeps on the chair.
+Кот спит на стуле.
+The sun rises slowly.
+Солнце встаёт медленно.
+I make a simple breakfast.
+Я готовлю простой завтрак.
+The bread is warm.
+Хлеб тёплый.
+My friend calls me.
+Мой друг звонит мне.
+We talk for a minute.
+Мы говорим минуту.
+
+We need bread and milk.
+Нам нужны хлеб и молоко.
+The soup is hot.
+Суп горячий.
+I cut an apple.
+Я режу яблоко.
+She cooks rice and fish.
+Она готовит рис и рыбу.
+The kitchen smells good.
+На кухне хорошо пахнет.
+We eat at the table.
+Мы едим за столом.
+He drinks water.
+Он пьёт воду.
+The cake is sweet.
+Пирог сладкий.
+I like green tea.
+Я люблю зелёный чай.
+We wash the plates.
+Мы моем тарелки.
+
+The house is small but warm.
+Дом маленький, но тёплый.
+The lamp stands near the bed.
+Лампа стоит у кровати.
+I clean the floor.
+Я мою пол.
+The door is open.
+Дверь открыта.
+A picture hangs on the wall.
+На стене висит картина.
+The room has two windows.
+В комнате два окна.
+We sit by the fire.
+Мы сидим у огня.
+The chair is old.
+Стул старый.
+I put the book on the shelf.
+Я кладу книгу на полку.
+The night is calm.
+Ночь спокойная.
+
+I go to work in the morning.
+Утром я иду на работу.
+She studies at the university.
+Она учится в университете.
+We write a short report.
+Мы пишем короткий отчёт.
+The teacher asks a question.
+Учитель задаёт вопрос.
+I read the instructions.
+Я читаю инструкцию.
+He fixes the old computer.
+Он чинит старый компьютер.
+The meeting starts at nine.
+Встреча начинается в девять.
+We plan the next week.
+Мы планируем следующую неделю.
+My desk is near the window.
+Мой стол у окна.
+I finish my task.
+Я заканчиваю свою задачу.
+
+The city is large and bright.
+Город большой и светлый.
+We walk along the river.
+Мы гуляем вдоль реки.
+The bus stops near the park.
+Автобус останавливается у парка.
+I buy a ticket.
+Я покупаю билет.
+The train leaves in an hour.
+Поезд уходит через час.
+She rides a bicycle.
+Она едет на велосипеде.
+The street is full of people.
+Улица полна людей.
+We visit a small museum.
+Мы посещаем маленький музей.
+The map shows the way.
+Карта показывает путь.
+I return home late.
+Я возвращаюсь домой поздно.
+
+The forest is green in summer.
+Летом лес зелёный.
+Rain falls on the roof.
+Дождь падает на крышу.
+The river flows to the sea.
+Река течёт к морю.
+A bird sings in the tree.
+Птица поёт на дереве.
+The snow covers the field.
+Снег покрывает поле.
+The wind is cold.
+Ветер холодный.
+We watch the stars at night.
+Ночью мы смотрим на звёзды.
+The flowers grow near the house.
+Цветы растут у дома.
+The sky is clear.
+Небо ясное.
+The moon is bright.
+Луна яркая.
+
+I sleep eight hours.
+Я сплю восемь часов.
+We run in the park.
+Мы бегаем в парке.
+She drinks water after the game.
+Она пьёт воду после игры.
+My back hurts a little.
+У меня немного болит спина.
+He goes to the doctor.
+Он идёт к врачу.
+Rest is important.
+Отдых важен.
+We play football on Sunday.
+Мы играем в футбол в воскресенье.
+The body needs movement.
+Телу нужно движение.
+I walk to the shop.
+Я иду в магазин пешком.
+A short walk helps.
+Короткая прогулка помогает.
+
+The computer starts slowly.
+Компьютер включается медленно.
+I write a small program.
+Я пишу маленькую программу.
+The file is on the disk.
+Файл на диске.
+We save our work.
+Мы сохраняем свою работу.
+The screen shows a message.
+Экран показывает сообщение.
+He opens the terminal.
+Он открывает терминал.
+The code works.
+Код работает.
+I fix one bug.
+Я исправляю одну ошибку.
+The network is quiet.
+Сеть тихая.
+We test the new version.
+Мы тестируем новую версию.
+
+I read a short story.
+Я читаю короткий рассказ.
+The book lies on the table.
+Книга лежит на столе.
+She plays the piano.
+Она играет на пианино.
+We listen to quiet music.
+Мы слушаем тихую музыку.
+The song is simple.
+Песня простая.
+He writes a poem.
+Он пишет стихотворение.
+The words are clear.
+Слова ясные.
+I turn the page.
+Я переворачиваю страницу.
+The library is open.
+Библиотека открыта.
+We talk about the book.
+Мы говорим о книге.
+
+I feel calm today.
+Сегодня я чувствую покой.
+She is happy.
+Она счастлива.
+He is tired but kind.
+Он устал, но добр.
+We are not afraid.
+Мы не боимся.
+The news makes me sad.
+Новость делает меня грустным.
+Hope helps us move.
+Надежда помогает нам идти.
+I smile at my friend.
+Я улыбаюсь другу.
+The child laughs.
+Ребёнок смеётся.
+We share our joy.
+Мы делимся своей радостью.
+Love grows slowly.
+Любовь растёт медленно.
+
+Good evening, Anna.
+Добрый вечер, Анна.
+Good evening, Peter.
+Добрый вечер, Пётр.
+How was your day?
+Как прошёл твой день?
+It was long but good.
+Он был долгим, но хорошим.
+Do you want some tea?
+Хочешь чаю?
+Yes, with milk.
+Да, с молоком.
+What are you reading?
+Что ты читаешь?
+A book about the sea.
+Книгу о море.
+Is it interesting?
+Она интересная?
+Yes, very interesting.
+Да, очень интересная.
+
+A small boy finds a key.
+Маленький мальчик находит ключ.
+He shows the key to his sister.
+Он показывает ключ сестре.
+They try to open the old door.
+Они пытаются открыть старую дверь.
+The door opens with a soft sound.
+Дверь открывается с тихим звуком.
+Inside they see a garden.
+Внутри они видят сад.
+The garden is full of light.
+Сад полон света.
+A white bird sits on a stone.
+Белая птица сидит на камне.
+The bird looks at the children.
+Птица смотрит на детей.
+They sit down and wait.
+Они садятся и ждут.
+The evening becomes quiet.
+Вечер становится тихим.
+
+The train moves through the night.
+Поезд едет сквозь ночь.
+I look out of the window.
+Я смотрю в окно.
+Small lights pass by.
+Маленькие огни проплывают мимо.
+The wheels make a steady sound.
+Колёса издают ровный звук.
+I think about my family.
+Я думаю о своей семье.
+Soon I will be home.
+Скоро я буду дома.
+The night is long.
+Ночь длинная.
+But the morning will come.
+Но утро придёт.
+
+The old man walks to the river.
+Старик идёт к реке.
+He carries a small boat.
+Он несёт маленькую лодку.
+The water is calm.
+Вода спокойная.
+He puts the boat on the water.
+Он ставит лодку на воду.
+The boat moves slowly.
+Лодка движется медленно.
+A fish jumps near the shore.
+Рыба прыгает у берега.
+The sun is warm.
+Солнце тёплое.
+The old man smiles.
+Старик улыбается.
+
+We build a small fire.
+Мы разводим маленький огонь.
+The wood is dry.
+Дрова сухие.
+The flame is bright.
+Пламя яркое.
+We warm our hands.
+Мы греем руки.
+The night is cold.
+Ночь холодная.
+A dog sleeps near the fire.
+Собака спит у огня.
+We speak in low voices.
+Мы говорим тихими голосами.
+The stars are far away.
+Звёзды далеко.
+
+I learn a new word.
+Я учу новое слово.
+The word is long.
+Слово длинное.
+I write it on paper.
+Я пишу его на бумаге.
+Then I say it aloud.
+Потом я говорю его вслух.
+My friend helps me.
+Мой друг помогает мне.
+We repeat the word.
+Мы повторяем слово.
+Now I know it.
+Теперь я знаю его.
+Learning takes time.
+Учение требует времени.
+
+The market is busy.
+Рынок оживлённый.
+We buy fresh fruit.
+Мы покупаем свежие фрукты.
+The seller smiles at us.
+Продавец улыбается нам.
+The apples are red.
+Яблоки красные.
+The pears are sweet.
+Груши сладкие.
+We pay and leave.
+Мы платим и уходим.
+The bag is heavy.
+Сумка тяжёлая.
+We walk home slowly.
+Мы медленно идём домой.
+
+A child draws a house.
+Ребёнок рисует дом.
+The house has a red roof.
+У дома красная крыша.
+A tree stands near the door.
+У двери стоит дерево.
+The sun shines above.
+Солнце светит сверху.
+A bird flies in the sky.
+Птица летит в небе.
+The child adds a cloud.
+Ребёнок добавляет облако.
+The picture is simple.
+Картина простая.
+The child is proud.
+Ребёнок горд.
+
+I hear a soft sound.
+Я слышу тихий звук.
+It comes from the garden.
+Он доносится из сада.
+A cat walks on the grass.
+Кот идёт по траве.
+The grass is wet.
+Трава мокрая.
+The cat looks at me.
+Кот смотрит на меня.
+I give it some milk.
+Я даю ему немного молока.
+It drinks and leaves.
+Он пьёт и уходит.
+The garden is quiet again.
+Сад снова тихий.
+
+We open the old book.
+Мы открываем старую книгу.
+The pages are yellow.
+Страницы жёлтые.
+A map is drawn inside.
+Внутри нарисована карта.
+The map shows a hidden path.
+Карта показывает скрытую тропу.
+We follow the path.
+Мы идём по тропе.
+The path leads to a hill.
+Тропа ведёт к холму.
+From the hill we see the sea.
+С холма мы видим море.
+The view is beautiful.
+Вид красивый.
+
+The phone rings.
+Телефон звонит.
+I answer it.
+Я отвечаю.
+A quiet voice speaks.
+Тихий голос говорит.
+It is my old friend.
+Это мой старый друг.
+We have not spoken for a year.
+Мы не говорили год.
+He asks about my life.
+Он спрашивает о моей жизни.
+I tell him about my work.
+Я рассказываю ему о своей работе.
+We promise to meet soon.
+Мы обещаем скоро встретиться.
+
+The rain stops.
+Дождь прекращается.
+The air becomes clean.
+Воздух становится чистым.
+A rainbow appears.
+Появляется радуга.
+The children run outside.
+Дети бегут на улицу.
+They point at the sky.
+Они показывают на небо.
+The colors are bright.
+Цвета яркие.
+The moment is short.
+Мгновение короткое.
+But they remember it.
+Но они помнят его.
+
+I make a plan for the day.
+Я составляю план на день.
+First I read.
+Сначала я читаю.
+Then I write.
+Потом я пишу.
+After lunch I walk.
+После обеда я гуляю.
+In the evening I rest.
+Вечером я отдыхаю.
+The plan is simple.
+План простой.
+I follow it slowly.
+Я следую ему медленно.
+The day is good.
+День хороший.
+
+She opens the letter.
+Она открывает письмо.
+The words are kind.
+Слова добрые.
+She reads them twice.
+Она читает их дважды.
+A smile appears on her face.
+На её лице появляется улыбка.
+She writes an answer.
+Она пишет ответ.
+The answer is short.
+Ответ короткий.
+But it comes from the heart.
+Но он идёт от сердца.
+She sends it at once.
+Она отправляет его сразу.
+
+The workshop is warm.
+Мастерская тёплая.
+Tools lie on the table.
+Инструменты лежат на столе.
+The man repairs a chair.
+Мужчина чинит стул.
+He works with care.
+Он работает с вниманием.
+The wood is smooth.
+Дерево гладкое.
+The chair stands again.
+Стул снова стоит.
+He smiles at his work.
+Он улыбается своей работе.
+Good work takes time.
+Хорошая работа требует времени.
+
+We plant a small tree.
+Мы сажаем маленькое дерево.
+The soil is soft.
+Земля мягкая.
+We give it water.
+Мы поливаем его.
+The sun gives it light.
+Солнце даёт ему свет.
+The tree grows slowly.
+Дерево растёт медленно.
+One day it will be tall.
+Однажды оно будет высоким.
+Birds will rest in its branches.
+Птицы будут отдыхать на его ветвях.
+Our work will live on.
+Наша работа будет жить.
+
+I sit by the window.
+Я сижу у окна.
+The street is quiet.
+Улица тихая.
+A man walks his dog.
+Мужчина гуляет с собакой.
+A child rides a bicycle.
+Ребёнок едет на велосипеде.
+The shop opens its door.
+Магазин открывает дверь.
+The day begins.
+День начинается.
+I drink my tea.
+Я пью свой чай.
+The world is awake.
+Мир проснулся.
+
+The sea is calm today.
+Сегодня море спокойное.
+Small waves touch the shore.
+Маленькие волны касаются берега.
+A boat waits near the pier.
+У причала ждёт лодка.
+The fisherman checks his net.
+Рыбак проверяет свою сеть.
+He works before sunrise.
+Он работает до восхода.
+The air smells of salt.
+Воздух пахнет солью.
+The first light appears.
+Появляется первый свет.
+The day begins at sea.
+День начинается в море.
+
+I meet a stranger.
+Я встречаю незнакомца.
+He asks for the way.
+Он спрашивает дорогу.
+I show him the map.
+Я показываю ему карту.
+The road is not far.
+Дорога недалеко.
+He thanks me and leaves.
+Он благодарит меня и уходит.
+A small kindness costs nothing.
+Маленькая доброта ничего не стоит.
+The city feels warmer.
+Город кажется теплее.
+I continue my walk.
+Я продолжаю свою прогулку.
+
+The library is silent.
+Библиотека молчит.
+People read at the tables.
+Люди читают за столами.
+A girl studies for an exam.
+Девушка готовится к экзамену.
+An old man reads the news.
+Старик читает новости.
+The shelves are full of books.
+Полки полны книг.
+Knowledge waits on every page.
+Знание ждёт на каждой странице.
+I choose a book and sit.
+Я выбираю книгу и сажусь.
+The hours pass quickly.
+Часы проходят быстро.
+
+We cook soup together.
+Мы вместе готовим суп.
+I cut the vegetables.
+Я режу овощи.
+She adds salt and water.
+Она добавляет соль и воду.
+The soup cooks slowly.
+Суп варится медленно.
+The kitchen is warm.
+Кухня тёплая.
+We talk about the day.
+Мы говорим о дне.
+The soup is ready.
+Суп готов.
+We eat with pleasure.
+Мы едим с удовольствием.
+
+The winter morning is cold.
+Зимнее утро холодное.
+Frost covers the window.
+Иней покрывает окно.
+I wear a warm coat.
+Я надеваю тёплое пальто.
+My breath is white.
+Моё дыхание белое.
+The snow shines in the sun.
+Снег блестит на солнце.
+Children play outside.
+Дети играют на улице.
+The air is sharp and clean.
+Воздух резкий и чистый.
+Winter has its own beauty.
+У зимы своя красота.
+
+I fix the old lamp.
+Я чиню старую лампу.
+The wire is broken.
+Провод сломан.
+I find the problem.
+Я нахожу проблему.
+The light returns.
+Свет возвращается.
+A small repair saves the day.
+Маленький ремонт спасает день.
+I put the tools away.
+Я убираю инструменты.
+The room is bright again.
+Комната снова светлая.
+Simple things matter.
+Простые вещи важны.
+
+The dog waits by the door.
+Собака ждёт у двери.
+It hears my steps.
+Она слышит мои шаги.
+Its tail moves fast.
+Её хвост быстро движется.
+I open the door.
+Я открываю дверь.
+The dog runs to me.
+Собака бежит ко мне.
+We walk in the park.
+Мы гуляем в парке.
+The dog is happy.
+Собака счастлива.
+Friendship needs no words.
+Дружбе не нужны слова.
+
+I write a short letter.
+Я пишу короткое письмо.
+The paper is white.
+Бумага белая.
+The pen is old.
+Ручка старая.
+The words come slowly.
+Слова приходят медленно.
+I write about my day.
+Я пишу о своём дне.
+I write about my hope.
+Я пишу о своей надежде.
+I sign my name.
+Я подписываю своё имя.
+Then I send the letter.
+Потом я отправляю письмо.
+
+The mountain is high.
+Гора высокая.
+The path is narrow.
+Тропа узкая.
+We climb step by step.
+Мы поднимаемся шаг за шагом.
+The air becomes thin.
+Воздух становится редким.
+We rest near a stone.
+Мы отдыхаем у камня.
+The valley lies below.
+Долина лежит внизу.
+The view takes our breath.
+Вид захватывает дыхание.
+We are tired but glad.
+Мы устали, но рады.
+
+The child asks a question.
+Ребёнок задаёт вопрос.
+Why is the sky blue?
+Почему небо синее?
+I do not know the answer.
+Я не знаю ответа.
+We look it up together.
+Мы ищем его вместе.
+The answer is long.
+Ответ длинный.
+But the child listens.
+Но ребёнок слушает.
+Now we both know more.
+Теперь мы оба знаем больше.
+Questions open the world.
+Вопросы открывают мир.
+
+The music is soft.
+Музыка тихая.
+A woman plays the violin.
+Женщина играет на скрипке.
+The room is full of sound.
+Комната полна звука.
+People listen in silence.
+Люди слушают в тишине.
+The last note fades.
+Последняя нота затихает.
+The room remains still.
+Комната остаётся неподвижной.
+Then everyone claps.
+Потом все хлопают.
+Music speaks without words.
+Музыка говорит без слов.
+
+I clean my desk.
+Я убираю свой стол.
+Papers go into a pile.
+Бумаги ложатся в стопку.
+The old cup goes to the kitchen.
+Старая чашка идёт на кухню.
+The desk looks new.
+Стол выглядит новым.
+A clear desk helps the mind.
+Чистый стол помогает уму.
+I open my notebook.
+Я открываю свой блокнот.
+The first page is empty.
+Первая страница пустая.
+A new idea can begin.
+Новая идея может начаться.
+
+The village is quiet.
+Деревня тихая.
+A rooster sings at dawn.
+Петух поёт на рассвете.
+Smoke rises from a chimney.
+Дым поднимается из трубы.
+A woman carries water.
+Женщина несёт воду.
+The fields are green.
+Поля зелёные.
+Children run along the road.
+Дети бегут по дороге.
+The day is simple and full.
+День простой и полный.
+Life moves at its own pace.
+Жизнь идёт в своём темпе.
+
+I turn off the light.
+Я выключаю свет.
+The room becomes dark.
+Комната становится тёмной.
+The bed is soft.
+Кровать мягкая.
+I close my eyes.
+Я закрываю глаза.
+The day is over.
+День закончен.
+Tomorrow will bring new work.
+Завтра принесёт новую работу.
+Sleep restores the body.
+Сон восстанавливает тело.
+The night is a friend.
+Ночь друг.
+; sum.asm — NASM x86-64, Linux syscalls, без libc (учебный корпус neiro, SenaxSYS Team, GPLv3)
+; Стиль проекта neiro: функции сохраняют rbx, r12-r15; rdi/rsi/rdx/rcx/rax свободны.
+
+section .text
+global _start
+
+; sum_to(n) -> rax = 1+2+...+n (rdi = n)
+sum_to:
+    xor eax, eax
+    xor ecx, ecx
+.loop:
+    inc ecx
+    add rax, rcx
+    cmp ecx, edi
+    jl .loop
+    ret
+
+; print_num(rdi) — вывод десятичного числа через syscall write
+print_num:
+    push rbx
+    push r12
+    mov rax, rdi
+    lea r12, [buf+31]
+    mov byte [r12], 10
+    mov ebx, 10
+.digits:
+    xor edx, edx
+    div rbx
+    add dl, '0'
+    dec r12
+    mov [r12], dl
+    test rax, rax
+    jnz .digits
+    mov rsi, r12
+    lea rdx, [buf+32]
+    sub rdx, r12
+    mov edi, 1
+    mov eax, 1          ; sys_write
+    syscall
+    pop r12
+    pop rbx
+    ret
+
+_start:
+    mov edi, 100
+    call sum_to         ; rax = 5050
+    mov rdi, rax
+    call print_num
+    mov edi, 0
+    mov eax, 60         ; sys_exit
+    syscall
+
+section .bss
+buf: resb 32
+
+; fib.asm — итеративный Фибоначчи, цикл с сохранением регистров
+section .text
+; fib(n) -> rax (rdi = n, n >= 0)
+fib:
+    push rbx
+    xor eax, eax        ; a = 0
+    mov ebx, 1          ; b = 1
+    mov ecx, edi
+    test ecx, ecx
+    jz .done
+.iter:
+    mov edx, eax
+    add edx, ebx        ; t = a + b
+    mov eax, ebx        ; a = b
+    mov ebx, edx        ; b = t
+    dec ecx
+    jnz .iter
+.done:
+    pop rbx
+    ret
+
+; memcpy_small(dst=rdi, src=rsi, n=rdx) — побайтовое копирование
+memcpy_small:
+    xor ecx, ecx
+.copy:
+    cmp rcx, rdx
+    jge .end
+    mov al, [rsi+rcx]
+    mov [rdi+rcx], al
+    inc rcx
+    jmp .copy
+.end:
+    ret
+
+; dot4(a=rdi, b=rsi) -> xmm0 = сумма 4 double (SSE2)
+dot4:
+    xorpd xmm0, xmm0
+    movupd xmm1, [rdi]
+    movupd xmm2, [rsi]
+    mulpd xmm1, xmm2
+    addpd xmm0, xmm1
+    movupd xmm1, [rdi+16]
+    movupd xmm2, [rsi+16]
+    mulpd xmm1, xmm2
+    addpd xmm0, xmm1
+    haddpd xmm0, xmm0
+    ret
+
+#!/bin/bash
+# backup.sh — резервные копии с ротацией (учебный корпус neiro, SenaxSYS Team, GPLv3)
+set -euo pipefail
+
+SRC="${1:?usage: backup.sh SRC_DIR DEST_DIR [KEEP]}"
+DEST="${2:?usage: backup.sh SRC_DIR DEST_DIR [KEEP]}"
+KEEP="${3:-5}"
+TS="$(date +%Y%m%d_%H%M%S)"
+NAME="backup_${TS}.tar.gz"
+
+log() { printf '[backup] %s\n' "$*" >&2; }
+
+mkdir -p "$DEST"
+log "архивирую $SRC -> $DEST/$NAME"
+tar -czf "$DEST/$NAME" -C "$(dirname "$SRC")" "$(basename "$SRC")"
+sha256sum "$DEST/$NAME" > "$DEST/$NAME.sha256"
+
+# ротация: оставить KEEP свежайших архивов
+ls -1t "$DEST"/backup_*.tar.gz 2>/dev/null | tail -n +$((KEEP + 1)) | while read -r old; do
+    log "удаляю старый $old"
+    rm -f "$old" "$old.sha256"
+done
+log "готово: $NAME"
+
+#!/bin/sh
+# stats.sh — статистика каталога, POSIX sh
+set -eu
+DIR="${1:-.}"
+[ -d "$DIR" ] || { echo "нет каталога: $DIR" >&2; exit 1; }
+
+files=0
+lines=0
+bytes=0
+for f in "$DIR"/*.txt; do
+    [ -f "$f" ] || continue
+    files=$((files + 1))
+    n=$(wc -l < "$f")
+    b=$(wc -c < "$f")
+    lines=$((lines + n))
+    bytes=$((bytes + b))
+done
+printf 'files=%d lines=%d bytes=%d\n' "$files" "$lines" "$bytes"
+
+# pipeline.sh — конвейер обработки с проверками
+#!/usr/bin/env bash
+set -euo pipefail
+IN="${1:?input file}"
+OUT="${2:-out.txt}"
+
+grep -v '^[[:space:]]*$' "$IN" \
+    | sed -e 's/[[:space:]]\+$//' -e 's/\r$//' \
+    | awk '!seen[$0]++' \
+    | sort \
+    > "$OUT"
+
+before=$(wc -l < "$IN")
+after=$(wc -l < "$OUT")
+echo "clean: $before -> $after строк (удалено $((before - after)))"
+
+# watch.sh — цикл с условием выхода и trap
+#!/bin/bash
+set -eu
+RUNNING=1
+trap 'RUNNING=0; echo "остановлено"' INT TERM
+
+while [ "$RUNNING" = 1 ]; do
+    load=$(cut -d' ' -f1 /proc/loadavg)
+    echo "$(date +%H:%M:%S) load=$load"
+    sleep 5
+done
+
+// stats.cpp — шаблоны и STL (учебный корпус neiro, SenaxSYS Team, GPLv3)
+#include <iostream>
+#include <vector>
+#include <algorithm>
+#include <numeric>
+#include <string>
+#include <map>
+
+template <typename T>
+T mean(const std::vector<T>& v) {
+    if (v.empty()) return T{};
+    T s = std::accumulate(v.begin(), v.end(), T{});
+    return s / static_cast<T>(v.size());
+}
+
+template <typename T>
+T median(std::vector<T> v) {
+    if (v.empty()) return T{};
+    std::sort(v.begin(), v.end());
+    size_t n = v.size();
+    return n % 2 ? v[n / 2] : (v[n / 2 - 1] + v[n / 2]) / 2;
+}
+
+std::map<std::string, int> word_freq(const std::vector<std::string>& words) {
+    std::map<std::string, int> freq;
+    for (const auto& w : words) ++freq[w];
+    return freq;
+}
+
+int main() {
+    std::vector<double> data{4.0, 1.0, 7.0, 3.0, 9.0, 2.0};
+    std::cout << "mean=" << mean(data) << " median=" << median(data) << "\n";
+    auto sorted = data;
+    std::sort(sorted.begin(), sorted.end(), [](double a, double b) { return a > b; });
+    for (double x : sorted) std::cout << x << ' ';
+    std::cout << '\n';
+    auto freq = word_freq({"neiro", "nano", "neiro", "asm", "nano", "neiro"});
+    for (const auto& [word, n] : freq) std::cout << word << ": " << n << '\n';
+    return 0;
+}
+
+// matrix.hpp — маленький класс матрицы с RAII
+#pragma once
+#include <vector>
+#include <stdexcept>
+#include <cstddef>
+
+class Matrix {
+public:
+    Matrix(std::size_t rows, std::size_t cols)
+        : rows_(rows), cols_(cols), data_(rows * cols, 0.0) {}
+    double& at(std::size_t r, std::size_t c) {
+        if (r >= rows_ || c >= cols_) throw std::out_of_range("index");
+        return data_[r * cols_ + c];
+    }
+    double at(std::size_t r, std::size_t c) const { return data_[r * cols_ + c]; }
+    std::size_t rows() const noexcept { return rows_; }
+    std::size_t cols() const noexcept { return cols_; }
+    Matrix operator+(const Matrix& o) const {
+        if (rows_ != o.rows_ || cols_ != o.cols_) throw std::invalid_argument("shape");
+        Matrix res(rows_, cols_);
+        for (std::size_t i = 0; i < data_.size(); ++i) res.data_[i] = data_[i] + o.data_[i];
+        return res;
+    }
+private:
+    std::size_t rows_, cols_;
+    std::vector<double> data_;
+};
+
+// unique.cpp — умные указатели и move-семантика
+#include <memory>
+#include <iostream>
+#include <utility>
+
+struct Node {
+    int value;
+    std::unique_ptr<Node> next;
+    explicit Node(int v) : value(v), next(nullptr) {}
+};
+
+class Stack {
+public:
+    void push(int v) {
+        auto n = std::make_unique<Node>(v);
+        n->next = std::move(head_);
+        head_ = std::move(n);
+        ++size_;
+    }
+    int pop() {
+        if (!head_) throw std::runtime_error("empty stack");
+        int v = head_->value;
+        head_ = std::move(head_->next);
+        --size_;
+        return v;
+    }
+    std::size_t size() const noexcept { return size_; }
+private:
+    std::unique_ptr<Node> head_;
+    std::size_t size_ = 0;
+};
+
+int main() {
+    Stack s;
+    s.push(10); s.push(20); s.push(30);
+    while (s.size()) std::cout << s.pop() << '\n';
+    return 0;
+}
+
+// Program.cs — C#: классы, LINQ, коллекции (учебный корпус neiro, SenaxSYS Team, GPLv3)
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace Neiro.Samples
+{
+    public record Sample(string Name, double Value);
+
+    public interface IReporter
+    {
+        void Report(IEnumerable<Sample> samples);
+    }
+
+    public sealed class ConsoleReporter : IReporter
+    {
+        public void Report(IEnumerable<Sample> samples)
+        {
+            foreach (var s in samples.OrderByDescending(x => x.Value))
+                Console.WriteLine($"{s.Name}: {s.Value:F3}");
+        }
+    }
+
+    public static class Stats
+    {
+        public static double Mean(IReadOnlyList<double> xs) =>
+            xs.Count == 0 ? 0.0 : xs.Average();
+
+        public static double Median(IReadOnlyList<double> xs)
+        {
+            if (xs.Count == 0) return 0.0;
+            var sorted = xs.OrderBy(x => x).ToList();
+            int n = sorted.Count;
+            return n % 2 == 1 ? sorted[n / 2] : (sorted[n / 2 - 1] + sorted[n / 2]) / 2.0;
+        }
+
+        public static IEnumerable<T> Where<T>(IEnumerable<T> src, Func<T, bool> pred)
+        {
+            foreach (var item in src)
+                if (pred(item)) yield return item;
+        }
+    }
+
+    public class Program
+    {
+        public static void Main(string[] args)
+        {
+            var samples = new List<Sample>
+            {
+                new("loss", 2.09), new("ppl", 8.1), new("acc", 0.42),
+            };
+            IReporter reporter = new ConsoleReporter();
+            reporter.Report(samples);
+
+            var values = samples.Select(s => s.Value).ToList();
+            Console.WriteLine($"mean={Stats.Mean(values):F3} median={Stats.Median(values):F3}");
+
+            var big = from s in samples where s.Value > 1.0 orderby s.Name select s.Name;
+            Console.WriteLine(string.Join(", ", big));
+
+            try
+            {
+                int.Parse(args.Length > 0 ? args[0] : "42");
+            }
+            catch (FormatException e)
+            {
+                Console.Error.WriteLine($"bad number: {e.Message}");
+            }
+        }
+    }
+}
+
+// Async.cs — async/await и отмена
+using System;
+using System.Threading;
+using System.Threading.Tasks;
+
+public static class AsyncDemo
+{
+    public static async Task<int> ComputeAsync(int n, CancellationToken ct)
+    {
+        int acc = 0;
+        for (int i = 1; i <= n; i++)
+        {
+            ct.ThrowIfCancellationRequested();
+            acc += i;
+            await Task.Delay(1, ct);
+        }
+        return acc;
+    }
+
+    public static async Task RunAsync()
+    {
+        using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(5));
+        int sum = await ComputeAsync(100, cts.Token);
+        Console.WriteLine($"sum={sum}");
+    }
+}
+
+/* str.c — работа со строками (учебный корпус neiro, SenaxSYS Team, GPLv3) */
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+static size_t count_chars(const char *s, char c) {
+    size_t n = 0;
+    for (const char *p = s; *p; p++) {
+        if (*p == c) n++;
+    }
+    return n;
+}
+
+static char *dup_upper(const char *s) {
+    size_t len = strlen(s);
+    char *out = malloc(len + 1);
+    if (!out) return NULL;
+    for (size_t i = 0; i < len; i++) {
+        char c = s[i];
+        out[i] = (c >= 'a' && c <= 'z') ? (char)(c - 32) : c;
+    }
+    out[len] = '\0';
+    return out;
+}
+
+int main(void) {
+    const char *text = "neiro nano language model";
+    printf("spaces: %zu\n", count_chars(text, ' '));
+    char *up = dup_upper(text);
+    if (up) { printf("%s\n", up); free(up); }
+    return 0;
+}
+
+/* vec.c — динамический массив целых */
+#include <stdio.h>
+#include <stdlib.h>
+#include <assert.h>
+
+typedef struct {
+    int *data;
+    size_t len;
+    size_t cap;
+} Vec;
+
+static void vec_init(Vec *v) { v->data = NULL; v->len = 0; v->cap = 0; }
+
+static void vec_push(Vec *v, int x) {
+    if (v->len == v->cap) {
+        size_t ncap = v->cap ? v->cap * 2 : 8;
+        int *nd = realloc(v->data, ncap * sizeof(int));
+        if (!nd) { perror("realloc"); exit(1); }
+        v->data = nd; v->cap = ncap;
+    }
+    v->data[v->len++] = x;
+}
+
+static long vec_sum(const Vec *v) {
+    long s = 0;
+    for (size_t i = 0; i < v->len; i++) s += v->data[i];
+    return s;
+}
+
+static void vec_free(Vec *v) { free(v->data); vec_init(v); }
+
+int main(void) {
+    Vec v; vec_init(&v);
+    for (int i = 1; i <= 100; i++) vec_push(&v, i);
+    assert(v.len == 100);
+    printf("sum=%ld\n", vec_sum(&v));
+    vec_free(&v);
+    return 0;
+}
+
+/* bits.c — битовые операции и подсчёт единиц */
+#include <stdio.h>
+#include <stdint.h>
+
+static int popcount32(uint32_t x) {
+    int n = 0;
+    while (x) { x &= x - 1; n++; }
+    return n;
+}
+
+static uint32_t reverse_bits(uint32_t x) {
+    uint32_t r = 0;
+    for (int i = 0; i < 32; i++) { r = (r << 1) | (x & 1u); x >>= 1; }
+    return r;
+}
+
+int main(void) {
+    uint32_t x = 0xDEADBEEFu;
+    printf("popcount=%d reversed=%08x\n", popcount32(x), reverse_bits(x));
+    return 0;
+}
+
+// stats.go — Go: срезы, карты, ошибки (учебный корпус neiro, SenaxSYS Team, GPLv3)
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"sort"
+	"strconv"
+	"strings"
+)
+
+func mean(xs []float64) (float64, error) {
+	if len(xs) == 0 {
+		return 0, fmt.Errorf("пустой срез")
+	}
+	var s float64
+	for _, x := range xs {
+		s += x
+	}
+	return s / float64(len(xs)), nil
+}
+
+func wordFreq(text string) map[string]int {
+	freq := make(map[string]int)
+	for _, w := range strings.Fields(strings.ToLower(text)) {
+		w = strings.Trim(w, ".,;:!?()\"'")
+		if w != "" {
+			freq[w]++
+		}
+	}
+	return freq
+}
+
+type Sample struct {
+	Name  string
+	Value float64
+}
+
+func parseSamples(path string) ([]Sample, error) {
+	f, err := os.Open(path)
+	if err != nil {
+		return nil, fmt.Errorf("open: %w", err)
+	}
+	defer f.Close()
+	var out []Sample
+	sc := bufio.NewScanner(f)
+	for sc.Scan() {
+		line := strings.TrimSpace(sc.Text())
+		if line == "" || strings.HasPrefix(line, "#") {
+			continue
+		}
+		parts := strings.SplitN(line, "=", 2)
+		if len(parts) != 2 {
+			return nil, fmt.Errorf("строка %q: нет '='", line)
+		}
+		v, err := strconv.ParseFloat(strings.TrimSpace(parts[1]), 64)
+		if err != nil {
+			return nil, fmt.Errorf("число %q: %w", parts[1], err)
+		}
+		out = append(out, Sample{Name: strings.TrimSpace(parts[0]), Value: v})
+	}
+	return out, sc.Err()
+}
+
+func main() {
+	data := []float64{4, 1, 7, 3, 9}
+	m, err := mean(data)
+	if err != nil {
+		fmt.Fprintln(os.Stderr, "ошибка:", err)
+		os.Exit(1)
+	}
+	fmt.Printf("mean=%.3f\n", m)
+
+	freq := wordFreq("neiro nano neiro asm nano neiro")
+	keys := make([]string, 0, len(freq))
+	for k := range freq {
+		keys = append(keys, k)
+	}
+	sort.Slice(keys, func(i, j int) bool {
+		if freq[keys[i]] != freq[keys[j]] {
+			return freq[keys[i]] > freq[keys[j]]
+		}
+		return keys[i] < keys[j]
+	})
+	for _, k := range keys {
+		fmt.Printf("%s: %d\n", k, freq[k])
+	}
+}
+
+// workers.go — горутины, каналы, WaitGroup
+package main
+
+import (
+	"fmt"
+	"sync"
+)
+
+func worker(id int, jobs <-chan int, results chan<- int, wg *sync.WaitGroup) {
+	defer wg.Done()
+	for j := range jobs {
+		results <- j * j
+	}
+}
+
+func main() {
+	jobs := make(chan int, 16)
+	results := make(chan int, 16)
+	var wg sync.WaitGroup
+	for w := 1; w <= 4; w++ {
+		wg.Add(1)
+		go worker(w, jobs, results, &wg)
+	}
+	go func() {
+		for j := 1; j <= 20; j++ {
+			jobs <- j
+		}
+		close(jobs)
+	}()
+	go func() {
+		wg.Wait()
+		close(results)
+	}()
+	sum := 0
+	for r := range results {
+		sum += r
+	}
+	fmt.Println("sum of squares:", sum)
+}
+
+// stats.js — JavaScript: функции, массивы, классы (учебный корпус neiro, SenaxSYS Team, GPLv3)
+"use strict";
+
+const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
+
+function median(xs) {
+  if (!xs.length) return 0;
+  const s = [...xs].sort((a, b) => a - b);
+  const n = s.length;
+  return n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2;
+}
+
+function wordFreq(text) {
+  const freq = new Map();
+  for (const w of text.toLowerCase().split(/\s+/)) {
+    const key = w.replace(/[^\p{L}\p{N}_-]/gu, "");
+    if (key) freq.set(key, (freq.get(key) || 0) + 1);
+  }
+  return freq;
+}
+
+class Sample {
+  constructor(name, value) {
+    this.name = name;
+    this.value = value;
+  }
+  toString() {
+    return `${this.name}: ${this.value.toFixed(3)}`;
+  }
+}
+
+class Registry {
+  #items = [];
+  add(item) {
+    this.#items.push(item);
+    return this;
+  }
+  best() {
+    return this.#items.reduce((a, b) => (b.value < a.value ? b : a), this.#items[0]);
+  }
+  get size() {
+    return this.#items.length;
+  }
+  [Symbol.iterator]() {
+    return this.#items[Symbol.iterator]();
+  }
+}
+
+async function loadLines(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const text = await res.text();
+  return text.split("\n").filter((ln) => ln.trim() !== "");
+}
+
+const data = [4, 1, 7, 3, 9];
+console.log("mean=", mean(data), "median=", median(data));
+const freq = wordFreq("neiro nano neiro asm nano neiro");
+[...freq.entries()]
+  .sort((a, b) => b[1] - a[1])
+  .forEach(([w, n]) => console.log(`${w}: ${n}`));
+
+const reg = new Registry().add(new Sample("loss", 2.09)).add(new Sample("ppl", 8.1));
+console.log("best:", String(reg.best()), "size:", reg.size);
+
+module.exports = { mean, median, wordFreq, Sample, Registry, loadLines };
+
+// events.js — замыкания, промисы, деструктуризация
+"use strict";
+
+function makeCounter(start = 0) {
+  let n = start;
+  return {
+    inc: () => ++n,
+    dec: () => --n,
+    get value() {
+      return n;
+    },
+  };
+}
+
+const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function retry(fn, attempts = 3, waitMs = 100) {
+  for (let i = 1; i <= attempts; i++) {
+    try {
+      return await fn();
+    } catch (err) {
+      if (i === attempts) throw err;
+      await delay(waitMs * i);
+    }
+  }
+}
+
+const { inc, value } = makeCounter(10);
+inc();
+console.log(value);
+
+-- stats.lua — Lua: таблицы, функции, метатаблицы (учебный корпус neiro, SenaxSYS Team, GPLv3)
+local M = {}
+
+function M.mean(xs)
+  if #xs == 0 then return 0 end
+  local s = 0
+  for _, x in ipairs(xs) do s = s + x end
+  return s / #xs
+end
+
+function M.median(xs)
+  local t = {}
+  for i, x in ipairs(xs) do t[i] = x end
+  table.sort(t)
+  local n = #t
+  if n == 0 then return 0 end
+  if n % 2 == 1 then return t[(n + 1) / 2] end
+  return (t[n / 2] + t[n / 2 + 1]) / 2
+end
+
+function M.word_freq(text)
+  local freq = {}
+  for w in text:lower():gmatch("[%w_]+") do
+    freq[w] = (freq[w] or 0) + 1
+  end
+  return freq
+end
+
+function M.sorted_pairs(t, cmp)
+  local keys = {}
+  for k in pairs(t) do keys[#keys + 1] = k end
+  table.sort(keys, cmp or function(a, b) return a < b end)
+  local i = 0
+  return function()
+    i = i + 1
+    if keys[i] ~= nil then return keys[i], t[keys[i]] end
+  end
+end
+
+-- метатаблица: вектор с арифметикой
+local Vec = {}
+Vec.__index = Vec
+
+function Vec.new(x, y)
+  return setmetatable({ x = x or 0, y = y or 0 }, Vec)
+end
+
+function Vec.__add(a, b)
+  return Vec.new(a.x + b.x, a.y + b.y)
+end
+
+function Vec.__mul(a, k)
+  return Vec.new(a.x * k, a.y * k)
+end
+
+function Vec.__tostring(v)
+  return string.format("(%g, %g)", v.x, v.y)
+end
+
+function Vec.norm(v)
+  return math.sqrt(v.x * v.x + v.y * v.y)
+end
+
+local data = { 4, 1, 7, 3, 9 }
+print("mean=", M.mean(data), "median=", M.median(data))
+for w, n in M.sorted_pairs(M.word_freq("neiro nano neiro asm"), function(a, b) return a < b end) do
+  print(w, n)
+end
+local a, b = Vec.new(1, 2), Vec.new(3, 4)
+print(tostring(a + b), tostring(a * 2), Vec.norm(b))
+
+return M
+
+-- files.lua — чтение файлов и корутины
+local function read_lines(path)
+  local f, err = io.open(path, "r")
+  if not f then return nil, err end
+  local lines = {}
+  for ln in f:lines() do lines[#lines + 1] = ln end
+  f:close()
+  return lines
+end
+
+local function producer(t)
+  return coroutine.create(function()
+    for _, v in ipairs(t) do coroutine.yield(v) end
+  end)
+end
+
+local co = producer({ "neiro", "nano", "asm" })
+while coroutine.status(co) ~= "dead" do
+  local ok, v = coroutine.resume(co)
+  if ok and v then print(v) end
+end
+
+# stats.nr — язык neiro: матрицы, автоград, обучение (учебный корпус neiro, SenaxSYS Team, GPLv3)
+# neiro — язык без libc: матрицы f64, reverse-mode autograd, UTF-8 строки.
+
+func assert_near(a, b, eps)
+    let d = a - b
+    if d < 0
+        let d = 0 - d
+    end
+    if d > eps
+        print "FAIL:", a, "!=", b
+        exit(1)
+    end
+    return 1
+end
+
+let seed(1337)
+let A = mat(2, 3, 1, 2, 3, 4, 5, 6)
+let B = mat(3, 2, 1, 0, 0, 1, 1, 1)
+let C = matmul(A, B)
+assert_near(at(C, 0, 0), 4, 1e-9)
+assert_near(at(C, 1, 1), 11, 1e-9)
+print "C=", C
+
+# автоград: градиент суммы квадратов через ленту
+tape_start()
+let X = mat(1, 3, 1, 2, 3)
+let Y = mulm(X, X)
+let L = sum(Y, 1)
+backward(L)
+let G = grad_of(X)
+assert_near(at(G, 0, 0), 2, 1e-6)
+assert_near(at(G, 0, 2), 6, 1e-6)
+tape_stop()
+
+# обучение 2-2-1 на XOR через autograd
+let X = mat(4, 2, 0,0, 0,1, 1,0, 1,1)
+let T = mat(4, 1, 0, 1, 1, 0)
+let W1 = random(2, 8)
+let b1 = zeros(1, 8)
+let W2 = random(8, 1)
+let b2 = zeros(1, 1)
+let eta = 0.5
+let ep = 0
+while ep < 2000
+    tape_start()
+    let H = tanhm(addm(matmul(X, W1), b1))
+    let P = addm(matmul(H, W2), b2)
+    let D = subm(P, T)
+    let L = meanm(mulm(D, D))
+    backward(L)
+    let gW1 = grad_of(W1)
+    let gW2 = grad_of(W2)
+    let W1 = subm(W1, scalem(gW1, eta))
+    let W2 = subm(W2, scalem(gW2, eta))
+    tape_stop()
+    let ep = ep + 1
+end
+print "XOR loss=", at(L, 0, 0)
+
+# строки UTF-8 и файловый ввод-вывод
+let s = "привет neiro"
+print "slen=", slen(s), " blen=", blen(s)
+write_text("/tmp/neiro_demo.txt", strcat(s, chr(10)))
+let back = read_text("/tmp/neiro_demo.txt")
+if streq(substr(back, 0, slen(s)), s) == 1
+    print "roundtrip OK"
+end
+
+#!/usr/bin/perl
+# freq.pl — частоты слов (учебный корпус neiro, SenaxSYS Team, GPLv3)
+use strict;
+use warnings;
+use utf8;
+binmode(STDOUT, ':encoding(UTF-8)');
+
+my $file = shift @ARGV // die "usage: freq.pl FILE [TOP]\n";
+my $top  = shift @ARGV // 10;
+
+open(my $fh, '<:encoding(UTF-8)', $file) or die "не открыть $file: $!\n";
+my %freq;
+my $total = 0;
+while (my $line = <$fh>) {
+    chomp $line;
+    for my $w (split /\s+/, lc $line) {
+        $w =~ s/[^\w\-]//g;
+        next unless length $w;
+        $freq{$w}++;
+        $total++;
+    }
+}
+close $fh;
+
+my @sorted = sort { $freq{$b} <=> $freq{$a} || $a cmp $b } keys %freq;
+printf "total=%d unique=%d\n", $total, scalar(@sorted);
+for my $w (@sorted[0 .. ($top < @sorted ? $top - 1 : $#sorted)]) {
+    printf "%-20s %6d  %.2f%%\n", $w, $freq{$w}, 100 * $freq{$w} / $total;
+}
+
+#!/usr/bin/perl
+# clean.pl — нормализация и дедупликация строк
+use strict;
+use warnings;
+
+my %seen;
+my @out;
+my ($dups, $blank) = (0, 0);
+while (my $line = <STDIN>) {
+    $line =~ s/\r?\n$//;
+    $line =~ s/^\s+|\s+$//g;
+    $line =~ s/[ \t]+/ /g;
+    if ($line eq '') { $blank++; next; }
+    if ($seen{$line}++) { $dups++; next; }
+    push @out, $line;
+}
+print "$_\n" for @out;
+printf STDERR "clean: kept=%d dups=%d blank=%d\n", scalar(@out), $dups, $blank;
+
+#!/usr/bin/perl
+# matrix.pl — операции над матрицами как массивами массивов
+use strict;
+use warnings;
+
+sub mat_new {
+    my ($rows, $cols, $fill) = @_;
+    return [ map { [ ($fill // 0) x $cols ] } 1 .. $rows ];
+}
+
+sub mat_mul {
+    my ($a, $b) = @_;
+    my $n = scalar @$a;
+    my $m = scalar @{$b->[0]};
+    my $k = scalar @$b;
+    my $c = mat_new($n, $m);
+    for my $i (0 .. $n - 1) {
+        for my $j (0 .. $m - 1) {
+            my $s = 0;
+            $s += $a->[$i][$_] * $b->[$_][$j] for 0 .. $k - 1;
+            $c->[$i][$j] = $s;
+        }
+    }
+    return $c;
+}
+
+sub mat_show {
+    my ($m) = @_;
+    for my $row (@$m) {
+        print join(' ', map { sprintf '%6.2f', $_ } @$row), "\n";
+    }
+}
+
+my $a = mat_new(2, 3, 1);
+my $b = mat_new(3, 2, 2);
+mat_show(mat_mul($a, $b));
+
+# code_project.txt — выдержки из кода проекта neiro (SenaxSYS Team, GPLv3)
+
+/* --- asm/p4_builtin.asm (NASM x86-64, фрагмент) --- */
+; =====================================================================
+;  ЧАСТЬ 4: встроенные функции neiro (матрицы, числа, время)
+;  Аргументы снимаются со стека значений в обратном порядке.
+; =====================================================================
+
+%macro ARITY 1                ; ровно %1 аргументов, иначе ошибка
+    cmp qword [cb_argc], %1
+    jne %%bad
+    jmp %%ok
+%%bad:
+    mov rdi, e_args
+    mov rsi, e_args_len
+    call die_lin
+%%ok:
+%endmacro
+
+; ---------------------------------------------------------------------
+;  NEIRO-азбука (NAZ)
+;  Внутренний алфавит из 63 символов, допустимых в именах neiro.
+;  Код буквы — два байта: 'n' + символ naz_alpha[индекс].
+;  Индексы:
+;    0..25  — английские строчные a..z
+;    26..58 — русские строчные а..я (ё после е)
+;    59     — маркер заглавной буквы (далее идёт код буквы)
+;    60     — пробел, 61 — точка, 62 — запятая
+; ---------------------------------------------------------------------
+section .rodata
+naz_alpha: db "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ_"
+naz_alpha_len equ $-naz_alpha
+; маркер формата NAZ: без него unneiro() отказывается декодировать
+naz_marker: db "_NAZ1_"
+naz_marker_len equ $-naz_marker
+
+; алфавиты как данные языка (строчные + заглавные)
+abc_ru: db "абвгдеёжзийклмнопрстуфхцчшщъыьэюяАБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ"
+abc_ru_len equ $-abc_ru
+abc_en: db "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
+abc_en_len equ $-abc_en
+
+ru_lo: db 0xD0,0xB0, 0xD0,0xB1, 0xD0,0xB2, 0xD0,0xB3, 0xD0,0xB4, 0xD0,0xB5
+       db 0xD1,0x91, 0xD0,0xB6, 0xD0,0xB7, 0xD0,0xB8, 0xD0,0xB9, 0xD0,0xBA
+       db 0xD0,0xBB, 0xD0,0xBC, 0xD0,0xBD, 0xD0,0xBE, 0xD0,0xBF, 0xD1,0x80
+       db 0xD1,0x81, 0xD1,0x82, 0xD1,0x83, 0xD1,0x84, 0xD1,0x85, 0xD1,0x86
+       db 0xD1,0x87, 0xD1,0x88, 0xD1,0x89, 0xD1,0x8A, 0xD1,0x8B, 0xD1,0x8C
+       db 0xD1,0x8D, 0xD1,0x8E, 0xD1,0x8F
+
+ru_up: db 0xD0,0x90, 0xD0,0x91, 0xD0,0x92, 0xD0,0x93, 0xD0,0x94, 0xD0,0x95
+       db 0xD0,0x81, 0xD0,0x96, 0xD0,0x97, 0xD0,0x98, 0xD0,0x99, 0xD0,0x9A
+       db 0xD0,0x9B, 0xD0,0x9C, 0xD0,0x9D, 0xD0,0x9E, 0xD0,0x9F, 0xD0,0xA0
+       db 0xD0,0xA1, 0xD0,0xA2, 0xD0,0xA3, 0xD0,0xA4, 0xD0,0xA5, 0xD0,0xA6
+       db 0xD0,0xA7, 0xD0,0xA8, 0xD0,0xA9, 0xD0,0xAA, 0xD0,0xAB, 0xD0,0xAC
+       db 0xD0,0xAD, 0xD0,0xAE, 0xD0,0xAF
+
+section .text
+
+
+# --- tools/hw.sh (bash, фрагмент) ---
+#!/bin/sh
+# tools/hw.sh — отчёт о железе для старта сессии neiro.
+# Только чтение /proc, /sys и lscpu; без root и без сети.
+
+LC_ALL=C
+export LC_ALL
+
+say() { printf '%s\n' "$*"; }
+
+# --- модель и ISA -----------------------------------------------------
+model=$(sed -n 's/^model name[[:space:]]*:[[:space:]]*//p' /proc/cpuinfo | head -1)
+[ -n "$model" ] || model=$(sed -n 's/^Hardware[[:space:]]*:[[:space:]]*//p' /proc/cpuinfo | head -1)
+vendor=$(sed -n 's/^vendor_id[[:space:]]*:[[:space:]]*//p' /proc/cpuinfo | head -1)
+flags=$(sed -n 's/^flags[[:space:]]*:[[:space:]]*//p' /proc/cpuinfo | head -1)
+
+has_flag() { case " $flags " in *" $1 "*) echo 1 ;; *) echo 0 ;; esac; }
+
+say "model: ${model:-unknown}"
+say "vendor: ${vendor:-unknown}"
+say "avx2: $(has_flag avx2)"
+say "avx512: $(has_flag avx512f)"
+say "fma: $(has_flag fma)"
+say "avx_vnni: $(has_flag avx_vnni)"
+
+# --- топология (lscpu -p: без локализованных заголовков) --------------
+topo=$(lscpu -p=CPU,CORE,SOCKET 2>/dev/null | grep -v '^#')
+threads=$(printf '%s\n' "$topo" | grep -c '[0-9]')
+cores=$(printf '%s\n' "$topo" | awk -F, 'NF>=2{print $3 ":" $2}' | sort -u | wc -l)
+numa=$(lscpu 2>/dev/null | sed -n 's/^NUMA node(s):[[:space:]]*//p')
+[ -n "$numa" ] || numa=1
+
+// --- tools/gpu_probe.cu (CUDA C++, фрагмент) ---
+// tools/gpu_probe.cu — автономная CUDA-проба матричного умножения.
+// Назначение: честно измерить, что даёт обнаруженная GPU (F4.3), не трогая ni.
+// Собирается tools/gpu.sh (nvcc), запускается `make gpu`.
+// Формат строк стабильный и машинно-читаемый: "gpu_probe: ...".
+
+#include <cstdio>
+#include <cstdlib>
+#include <cmath>
+#include <algorithm>
+#include <vector>
+#include <cuda_runtime.h>
+
+#define CK(x) do { cudaError_t e = (x); if (e != cudaSuccess) { \
+    std::printf("gpu_probe: error=%s at %s:%d\n", cudaGetErrorString(e), __FILE__, __LINE__); \
+    return 2; } } while (0)
+
+template <typename T>
+__global__ void gemm_tiled(const T *A, const T *B, T *C, int n) {
+    __shared__ T As[16][16];
+    __shared__ T Bs[16][16];
+    int row = blockIdx.y * 16 + threadIdx.y;
+    int col = blockIdx.x * 16 + threadIdx.x;
+    T sum = (T)0;
+    for (int t = 0; t < n; t += 16) {
+        As[threadIdx.y][threadIdx.x] = A[row * n + t + threadIdx.x];
+        Bs[threadIdx.y][threadIdx.x] = B[(t + threadIdx.y) * n + col];
+        __syncthreads();
+        #pragma unroll
+        for (int k = 0; k < 16; ++k) sum = sum + As[threadIdx.y][k] * Bs[k][threadIdx.x];
+        __syncthreads();
+    }
+    C[row * n + col] = sum;
+}
+
+template <typename T>
+static double bench_type(const char *tag, int n, int reps, int *ok_out) {
+    size_t nn = (size_t)n * (size_t)n;
+    T *hA = (T *)std::malloc(nn * sizeof(T));
+    T *hB = (T *)std::malloc(nn * sizeof(T));
+    T *hC = (T *)std::malloc(nn * sizeof(T));
+
+# --- examples/xor.py (Python + NumPy, эталон) ---
+# Python + NumPy: эквивалент examples/xor.nr (2-2-1, tanh, MSE, SGD)
+# Ручной backward: в NumPy autograd нет. Замер — до того же loss, те же 2 потока.
+import time
+
+import numpy as np
+
+X = np.array([[0.0, 0.0], [0.0, 1.0], [1.0, 0.0], [1.0, 1.0]])
+Y = np.array([[0.0], [1.0], [1.0], [0.0]])
+rng = np.random.default_rng(12345)
+W1 = rng.uniform(-1.0, 1.0, (2, 2))
+W2 = rng.uniform(-1.0, 1.0, (2, 1))
+B1, B2 = np.zeros((1, 2)), np.zeros((1, 1))
+eta, n, target, max_epoch = 0.5, 4, 1e-4, 50000
+
+loss, epoch = 1.0, 0
+t0 = time.perf_counter()
+while epoch < max_epoch:
+    H = np.tanh(X @ W1 + B1)
+    O = np.tanh(H @ W2 + B2)
+    E = O - Y
+    loss = np.mean(E * E)
+
+    dO = 2 * E / n
+    dZ2 = dO * (1 - O * O)
+    dW2, dB2 = H.T @ dZ2, dZ2.sum(axis=0, keepdims=True)
+    dZ1 = (dZ2 @ W2.T) * (1 - H * H)
+    dW1, dB1 = X.T @ dZ1, dZ1.sum(axis=0, keepdims=True)
+
+    W1, W2 = W1 - eta * dW1, W2 - eta * dW2
+    B1, B2 = B1 - eta * dB1, B2 - eta * dB2
+
+# --- Makefile (фрагмент) ---
+# neiro 0.6.6 — сборка ассемблерной реализации
+# Собираем один файл ni.asm из частей и линкуем статически (без libc).
+
+PARTS = asm/p1_head.asm asm/p2_main.asm asm/p3_parse.asm asm/p4_builtin.asm asm/p5_io.asm
+
+# neiro-nano: пути/параметры для make info/gen (переопределяются из окружения/CLI)
+NANO_OUT    ?= kokan/weights/neiro-nano
+NANO_DATA   ?= models/neiro-nano/data.txt
+NANO_PROMPT ?= Привет
+NANO_STEPS  ?= 80
+NANO_TEMP   ?= 0.8
+NANO_TOPK   ?= 16
+NANO_TOPP   ?= 0.9
+NANO_SEED   ?= 42
+NANO_REP    ?= 0.5
+NANO_WIN    ?= 8
+NANO_SPLIT  ?= val
+NANO_MAXW   ?= 0
+EVAL_OUT    ?= kokan/eval
+EVAL_T      ?= 32
+MODEL_SRC   ?= kokan/weights/neiro-nano-x1-wd1e-3-2700/best
+MODEL_OUT   ?= kokan/model
+NANO_SAMPLES ?= Привет|Hello|Привет, мир|Hello world|Как дела?|The
+
+ni: $(PARTS)
+
+# textutil.py — строки и файлы (учебный корпус neiro, SenaxSYS Team, GPLv3)
+"""Утилиты обработки текста: нормализация, частоты, чтение файлов."""
+from __future__ import annotations
+
+import re
+from collections import Counter
+from pathlib import Path
+
+
+def normalize(text: str) -> str:
+    """Свернуть пробелы и пустые строки, убрать хвостовые пробелы."""
+    lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in text.splitlines()]
+    out: list[str] = []
+    blank = False
+    for ln in lines:
+        if not ln:
+            if not blank and out:
+                out.append("")
+            blank = True
+        else:
+            out.append(ln)
+            blank = False
+    return "\n".join(out).strip() + "\n"
+
+
+def word_freq(text: str) -> Counter:
+    words = re.findall(r"[A-Za-zА-Яа-яЁё0-9_]+", text.lower())
+    return Counter(words)
+
+
+def read_lines(path: str | Path) -> list[str]:
+    with open(path, encoding="utf-8") as f:
+        return [ln.rstrip("\n") for ln in f]
+
+
+def dedup(lines: list[str]) -> list[str]:
+    seen: set[str] = set()
+    out = []
+    for ln in lines:
+        if ln not in seen:
+            seen.add(ln)
+            out.append(ln)
+    return out
+
+
+if __name__ == "__main__":
+    sample = "neiro  nano\nneiro\tnano \n\n\nasm\n"
+    print(normalize(sample))
+    print(word_freq(sample).most_common(3))
+
+# train_loop.py — цикл обучения с метриками (стиль проекта)
+import math
+import random
+import time
+
+
+def sgd_step(w: list[float], grad: list[float], lr: float, wd: float = 0.0) -> None:
+    for i in range(len(w)):
+        g = grad[i] + wd * w[i]
+        w[i] -= lr * g
+
+
+def loss_fn(pred: list[float], target: list[float]) -> float:
+    n = len(pred)
+    return sum((p - t) ** 2 for p, t in zip(pred, target)) / n
+
+
+def train(epochs: int = 100, lr0: float = 0.05, seed: int = 1337) -> dict:
+    rng = random.Random(seed)
+    w = [rng.uniform(-0.5, 0.5) for _ in range(8)]
+    target = [float(i % 3) for i in range(8)]
+    best = math.inf
+    t0 = time.perf_counter()
+    for ep in range(1, epochs + 1):
+        lr = lr0 * (1.0 - 0.9 * ep / epochs)
+        grad = [2.0 * (w[i] - target[i]) / len(w) for i in range(len(w))]
+        sgd_step(w, grad, lr, wd=1e-3)
+        val = loss_fn(w, target)
+        if val < best:
+            best = val
+    return {"best_loss": best, "epochs": epochs, "time_s": time.perf_counter() - t0}
+
+
+if __name__ == "__main__":
+    print(train())
+
+# cli.py — argparse и подкоманды
+import argparse
+import sys
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(prog="neiro-tool", description="утилиты корпуса")
+    sub = p.add_subparsers(dest="cmd", required=True)
+    st = sub.add_parser("stats", help="статистика текста")
+    st.add_argument("file", type=str)
+    st.add_argument("--top", type=int, default=10)
+    cl = sub.add_parser("clean", help="нормализация")
+    cl.add_argument("file", type=str)
+    cl.add_argument("-o", "--out", type=str, default=None)
+    args = p.parse_args(argv)
+    text = Path(args.file).read_text(encoding="utf-8")
+    if args.cmd == "stats":
+        for word, n in word_freq(text).most_common(args.top):
+            print(f"{word}\t{n}")
+    else:
+        out = normalize(text)
+        if args.out:
+            Path(args.out).write_text(out, encoding="utf-8")
+        else:
+            sys.stdout.write(out)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
+
+// stats.rs — Rust: владение, Option/Result (учебный корпус neiro, SenaxSYS Team, GPLv3)
+use std::collections::HashMap;
+
+fn mean(xs: &[f64]) -> Option<f64> {
+    if xs.is_empty() {
+        return None;
+    }
+    Some(xs.iter().sum::<f64>() / xs.len() as f64)
+}
+
+fn median(xs: &mut Vec<f64>) -> Option<f64> {
+    if xs.is_empty() {
+        return None;
+    }
+    xs.sort_by(|a, b| a.partial_cmp(b).unwrap());
+    let n = xs.len();
+    Some(if n % 2 == 1 { xs[n / 2] } else { (xs[n / 2 - 1] + xs[n / 2]) / 2.0 })
+}
+
+fn word_freq(text: &str) -> HashMap<String, usize> {
+    let mut freq = HashMap::new();
+    for w in text.split_whitespace() {
+        let key = w.trim_matches(|c: char| !c.is_alphanumeric()).to_lowercase();
+        if !key.is_empty() {
+            *freq.entry(key).or_insert(0) += 1;
+        }
+    }
+    freq
+}
+
+#[derive(Debug, Clone)]
+struct Sample {
+    name: String,
+    value: f64,
+}
+
+impl Sample {
+    fn new(name: &str, value: f64) -> Self {
+        Self { name: name.to_string(), value }
+    }
+}
+
+fn parse_samples(lines: &[&str]) -> Result<Vec<Sample>, String> {
+    let mut out = Vec::new();
+    for (i, ln) in lines.iter().enumerate() {
+        let mut parts = ln.split('=');
+        let name = parts.next().ok_or_else(|| format!("строка {}: нет имени", i))?;
+        let val: f64 = parts
+            .next()
+            .ok_or_else(|| format!("строка {}: нет значения", i))?
+            .trim()
+            .parse()
+            .map_err(|e| format!("строка {}: {}", i, e))?;
+        out.push(Sample::new(name.trim(), val));
+    }
+    Ok(out)
+}
+
+fn main() {
+    let mut data = vec![4.0, 1.0, 7.0, 3.0, 9.0];
+    println!("mean={:?} median={:?}", mean(&data), median(&mut data));
+    let freq = word_freq("neiro nano neiro asm nano neiro");
+    let mut pairs: Vec<_> = freq.iter().collect();
+    pairs.sort_by(|a, b| b.1.cmp(a.1));
+    for (w, n) in pairs {
+        println!("{w}: {n}");
+    }
+    match parse_samples(&["loss=2.09", "ppl=8.1", "bad"]) {
+        Ok(samples) => println!("{samples:?}"),
+        Err(e) => eprintln!("ошибка: {e}"),
+    }
+}
+
+// threads.rs — каналы и потоки
+use std::sync::mpsc;
+use std::thread;
+
+fn main() {
+    let (tx, rx) = mpsc::channel();
+    let workers = 4;
+    for id in 0..workers {
+        let tx = tx.clone();
+        thread::spawn(move || {
+            let sum: u64 = (1..=1000).map(|x| x * (id + 1)).sum();
+            tx.send((id, sum)).unwrap();
+        });
+    }
+    drop(tx);
+    let mut results: Vec<(u64, u64)> = rx.iter().collect();
+    results.sort();
+    for (id, sum) in results {
+        println!("worker {id}: {sum}");
+    }
+}
+
+-- progression.sql — реестр прогонов модели (учебный корпус neiro, SenaxSYS Team, GPLv3)
+CREATE TABLE runs (
+    id          INTEGER PRIMARY KEY AUTOINCREMENT,
+    name        TEXT NOT NULL UNIQUE,
+    created_at  TEXT NOT NULL DEFAULT (datetime('now')),
+    val_loss    REAL NOT NULL,
+    ppl         REAL,
+    val_acc     REAL,
+    best_epoch  INTEGER NOT NULL,
+    epochs      INTEGER NOT NULL,
+    d_model     INTEGER NOT NULL,
+    d_ff        INTEGER NOT NULL,
+    ctx         INTEGER NOT NULL,
+    vocab       INTEGER NOT NULL,
+    wd          REAL NOT NULL DEFAULT 0,
+    chars       INTEGER NOT NULL
+);
+
+CREATE INDEX idx_runs_val_loss ON runs (val_loss);
+
+INSERT INTO runs (name, val_loss, ppl, val_acc, best_epoch, epochs, d_model, d_ff, ctx, vocab, wd, chars)
+VALUES
+    ('neiro-nano-x1-wd1e-3-2700', 2.092816, 8.108, 0.370, 2700, 2700, 32, 128, 32, 115, 0.001, 37059),
+    ('neiro-nano-x1-wd1e-3-1800', 2.122762, 8.354, 0.371, 1800, 1800, 32, 128, 32, 115, 0.001, 37059),
+    ('neiro-nano-x13b',           2.599137, 13.452, 0.272, 6,    50,   128, 512, 128, 115, 0,     37059);
+
+-- лучший прогон
+SELECT name, val_loss, ppl, best_epoch
+FROM runs
+ORDER BY val_loss ASC
+LIMIT 1;
+
+-- сравнение ёмкостей при одинаковом корпусе
+SELECT d_model, COUNT(*) AS n, MIN(val_loss) AS best_loss, AVG(val_loss) AS avg_loss
+FROM runs
+WHERE chars = 37059
+GROUP BY d_model
+HAVING COUNT(*) >= 1
+ORDER BY best_loss;
+
+-- журнал улучшений
+CREATE TABLE improvements (
+    run_id   INTEGER NOT NULL REFERENCES runs(id) ON DELETE CASCADE,
+    epoch    INTEGER NOT NULL,
+    val_loss REAL NOT NULL,
+    lr       REAL,
+    PRIMARY KEY (run_id, epoch)
+);
+
+SELECT r.name, i.epoch, i.val_loss
+FROM improvements i
+JOIN runs r ON r.id = i.run_id
+WHERE i.val_loss < 2.10
+ORDER BY i.val_loss DESC
+LIMIT 10;
+
+-- скользящее среднее по эпохам
+SELECT epoch,
+       val_loss,
+       AVG(val_loss) OVER (ORDER BY epoch ROWS BETWEEN 4 PRECEDING AND CURRENT ROW) AS smooth5
+FROM improvements
+WHERE run_id = 1;
+
+UPDATE runs SET val_acc = 0.370 WHERE name = 'neiro-nano-x1-wd1e-3-2700';
+DELETE FROM runs WHERE val_loss > 3.0 AND epochs < 100;
+
+// stats.ts — TypeScript: интерфейсы, дженерики, union-типы (учебный корпус neiro, SenaxSYS Team, GPLv3)
+interface Sample {
+  readonly name: string;
+  value: number;
+}
+
+type Metric = "loss" | "ppl" | "acc";
+
+interface Reporter<T> {
+  report(items: readonly T[]): void;
+}
+
+class ConsoleReporter implements Reporter<Sample> {
+  report(items: readonly Sample[]): void {
+    for (const s of [...items].sort((a, b) => a.value - b.value)) {
+      console.log(`${s.name}: ${s.value.toFixed(3)}`);
+    }
+  }
+}
+
+function mean(xs: readonly number[]): number {
+  return xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0;
+}
+
+function groupBy<T, K extends string | number>(
+  items: readonly T[],
+  key: (item: T) => K
+): Map<K, T[]> {
+  const out = new Map<K, T[]>();
+  for (const item of items) {
+    const k = key(item);
+    const bucket = out.get(k);
+    if (bucket) bucket.push(item);
+    else out.set(k, [item]);
+  }
+  return out;
+}
+
+function assertNever(x: never): never {
+  throw new Error(`неожиданный вариант: ${JSON.stringify(x)}`);
+}
+
+function formatMetric(m: Metric, value: number): string {
+  switch (m) {
+    case "loss":
+      return `loss=${value.toFixed(6)}`;
+    case "ppl":
+      return `ppl=${value.toFixed(3)}`;
+    case "acc":
+      return `acc=${(value * 100).toFixed(1)}%`;
+    default:
+      return assertNever(m);
+  }
+}
+
+class Progression<T extends Sample> {
+  private items: T[] = [];
+  constructor(private readonly limit: number = 100) {}
+  push(item: T): void {
+    this.items.push(item);
+    if (this.items.length > this.limit) this.items.shift();
+  }
+  best(): T | undefined {
+    return this.items.reduce<T | undefined>(
+      (a, b) => (a === undefined || b.value < a.value ? b : a),
+      undefined
+    );
+  }
+  get length(): number {
+    return this.items.length;
+  }
+}
+
+const samples: Sample[] = [
+  { name: "loss", value: 2.09 },
+  { name: "ppl", value: 8.1 },
+  { name: "acc", value: 0.42 },
+];
+const reporter: Reporter<Sample> = new ConsoleReporter();
+reporter.report(samples);
+console.log(formatMetric("loss", mean(samples.map((s) => s.value))));
+const grouped = groupBy(samples, (s) => (s.value > 1 ? "big" : "small"));
+console.log(grouped.size);
+
+export { mean, groupBy, formatMetric, ConsoleReporter, Progression };
+export type { Sample, Metric, Reporter };
+

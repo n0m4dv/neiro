@@ -1,0 +1,10 @@
+corpus=kokan/data.lang-37k.txt
+split=val
+checkpoint_before=kokan/weights/neiro-nano-x1-wd1e-3-3600/best
+val_loss_before=2.082717
+checkpoint_merged=kokan/weights/neiro-nano-code-3900/best
+val_loss_merged=2.732749
+ppl_merged=15.375097
+acc_merged=0.271196
+windows=115
+note=retention после продолжения на mixed-корпусе ухудшился честно: 2.082717 -> 2.732749

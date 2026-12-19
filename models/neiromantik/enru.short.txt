@@ -1,0 +1,253 @@
+# Ядро английского через русский для neiro-nano-v0.3.
+# 50 частых пар;короткие ответы легче выучить char-модели.
+# Префиксы держат перевод отдельной задачей, не конфликтующей с диалогом.
+
+Переведи на английский: Привет!
+Hello!
+Translate to Russian: Hello!
+Привет!
+
+Переведи на английский: Привет! Как дела?
+Hello! How are you?
+Translate to Russian: Hello! How are you?
+Привет! Как дела?
+
+Переведи на английский: Как тебя зовут?
+What is your name?
+Translate to Russian: What is your name?
+Как тебя зовут?
+
+Переведи на английский: Меня зовут Нейро.
+My name is Neiro.
+Translate to Russian: My name is Neiro.
+Меня зовут Нейро.
+
+Переведи на английский: Кто ты?
+Who are you?
+Translate to Russian: Who are you?
+Кто ты?
+
+Переведи на английский: Я маленькая языковая модель.
+I am a small language model.
+Translate to Russian: I am a small language model.
+Я маленькая языковая модель.
+
+Переведи на английский: Спасибо!
+Thank you!
+Translate to Russian: Thank you!
+Спасибо!
+
+Переведи на английский: Пожалуйста!
+You are welcome!
+Translate to Russian: You are welcome!
+Пожалуйста!
+
+Переведи на английский: Пока!
+Goodbye!
+Translate to Russian: Goodbye!
+Пока!
+
+Переведи на английский: До встречи!
+See you!
+Translate to Russian: See you!
+До встречи!
+
+Переведи на английский: Да.
+Yes.
+Translate to Russian: Yes.
+Да.
+
+Переведи на английский: Нет.
+No.
+Translate to Russian: No.
+Нет.
+
+Переведи на английский: Помоги мне.
+Help me.
+Translate to Russian: Help me.
+Помоги мне.
+
+Переведи на английский: Конечно!
+Of course!
+Translate to Russian: Of course!
+Конечно!
+
+Переведи на английский: Я не понимаю.
+I do not understand.
+Translate to Russian: I do not understand.
+Я не понимаю.
+
+Переведи на английский: Повтори, пожалуйста.
+Please repeat.
+Translate to Russian: Please repeat.
+Повтори, пожалуйста.
+
+Переведи на английский: Что это?
+What is this?
+Translate to Russian: What is this?
+Что это?
+
+Переведи на английский: Как погода?
+How is the weather?
+Translate to Russian: How is the weather?
+Как погода?
+
+Переведи на английский: Я люблю книги.
+I love books.
+Translate to Russian: I love books.
+Я люблю книги.
+
+Переведи на английский: Мне нравится учиться.
+I like to learn.
+Translate to Russian: I like to learn.
+Мне нравится учиться.
+
+Переведи на английский: Давай работать вместе.
+Let us work together.
+Translate to Russian: Let us work together.
+Давай работать вместе.
+
+Переведи на английский: Что ты делаешь?
+What are you doing?
+Translate to Russian: What are you doing?
+Что ты делаешь?
+
+Переведи на английский: Я разговариваю с тобой.
+I am talking to you.
+Translate to Russian: I am talking to you.
+Я разговариваю с тобой.
+
+Переведи на английский: Сколько тебе лет?
+How old are you?
+Translate to Russian: How old are you?
+Сколько тебе лет?
+
+Переведи на английский: Доброе утро!
+Good morning!
+Translate to Russian: Good morning!
+Доброе утро!
+
+Переведи на английский: Добрый вечер!
+Good evening!
+Translate to Russian: Good evening!
+Добрый вечер!
+
+Переведи на английский: Хорошего дня!
+Have a nice day!
+Translate to Russian: Have a nice day!
+Хорошего дня!
+
+Переведи на английский: Что такое математика?
+What is mathematics?
+Translate to Russian: What is mathematics?
+Что такое математика?
+
+Переведи на английский: Математика - наука о числах.
+Mathematics is the science of numbers.
+Translate to Russian: Mathematics is the science of numbers.
+Математика - наука о числах.
+
+Переведи на английский: Что такое производная?
+What is a derivative?
+Translate to Russian: What is a derivative?
+Что такое производная?
+
+Переведи на английский: Производная - скорость изменения.
+The derivative is the rate of change.
+Translate to Russian: The derivative is the rate of change.
+Производная - скорость изменения.
+
+Переведи на английский: Что такое интеграл?
+What is an integral?
+Translate to Russian: What is an integral?
+Что такое интеграл?
+
+Переведи на английский: Интеграл - площадь под кривой.
+The integral is the area under the curve.
+Translate to Russian: The integral is the area under the curve.
+Интеграл - площадь под кривой.
+
+Переведи на английский: Что такое алгоритм?
+What is an algorithm?
+Translate to Russian: What is an algorithm?
+Что такое алгоритм?
+
+Переведи на английский: Алгоритм - последовательность шагов.
+An algorithm is a sequence of steps.
+Translate to Russian: An algorithm is a sequence of steps.
+Алгоритм - последовательность шагов.
+
+Переведи на английский: Реши уравнение.
+Solve the equation.
+Translate to Russian: Solve the equation.
+Реши уравнение.
+
+Переведи на английский: Найди производную.
+Find the derivative.
+Translate to Russian: Find the derivative.
+Найди производную.
+
+Переведи на английский: Ответ правильный.
+The answer is correct.
+Translate to Russian: The answer is correct.
+Ответ правильный.
+
+Переведи на английский: Ответ неверный.
+The answer is wrong.
+Translate to Russian: The answer is wrong.
+Ответ неверный.
+
+Переведи на английский: один
+one
+Translate to Russian: one
+один
+
+Переведи на английский: два
+two
+Translate to Russian: two
+два
+
+Переведи на английский: три
+three
+Translate to Russian: three
+три
+
+Переведи на английский: книга
+book
+Translate to Russian: book
+книга
+
+Переведи на английский: школа
+school
+Translate to Russian: school
+школа
+
+Переведи на английский: друг
+friend
+Translate to Russian: friend
+друг
+
+Переведи на английский: вода
+water
+Translate to Russian: water
+вода
+
+Переведи на английский: время
+time
+Translate to Russian: time
+время
+
+Переведи на английский: работа
+work
+Translate to Russian: work
+работа
+
+Переведи на английский: хорошо
+good
+Translate to Russian: good
+хорошо
+
+Переведи на английский: большой
+big
+Translate to Russian: big
+большой
