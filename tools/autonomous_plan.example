@@ -1,0 +1,8 @@
+# Пример плана для tools/autonomous_runner.sh (поля разделены '|').
+# ВАЖНО: раннер не трогает kokan/weights/neiromantik-1/best и не делает push.
+# Формат: name|command|marker|timeout_s|retries
+validate|make test && touch "$RUN_DIR/validate.done"|$RUN_DIR/validate.done|1800|1
+book_stream|python3 tools/prep_book_stream.py --book kokan/data.books.txt --book-id books1 --out-dir kokan/book_stream_auto && touch "$RUN_DIR/book_stream.done"|$RUN_DIR/book_stream.done|3600|1
+ru_stage|taskset -c $P_CPUS env NEIRO_NCPU=$NEIRO_NCPU ./ni models/neiromantik/train_v3.nr kokan/ru_v02/ids/ids.nrw 3 kokan/weights/neiromantik-1.5/best new 256 512 61440 0.0003 0.9 4096 3 && touch "$RUN_DIR/ru_stage.done"|$RUN_DIR/ru_stage.done|14400|1
+lm_val|taskset -c $P_CPUS env NEIRO_NCPU=$NEIRO_NCPU ./ni models/neiromantik/eval_v3.nr kokan/weights/neiromantik-1.5/best kokan/book_stream/val_ids.nrw > "$RUN_DIR/lm_val.txt" && touch "$RUN_DIR/lm_val.done"|$RUN_DIR/lm_val.done|1800|1
+gates|taskset -c $P_CPUS env NEIRO_NCPU=$NEIRO_NCPU NEIROMANTIK_GEN=models/neiromantik/generate_v2.nr tools/eval_nano1.sh kokan/weights/neiromantik-1.5/best > "$RUN_DIR/gates.txt" 2>&1 && touch "$RUN_DIR/gates.done"|$RUN_DIR/gates.done|3600|1

@@ -1,0 +1,10 @@
+# План линии neiromantik-1.5 для автономного контура HomeLab.
+# Формат: name|command|marker|timeout_s|retries
+# ВАЖНО: каноническая kokan/weights/neiromantik-1/best не перезаписывается,
+# git push и промоушен весов не выполняются никогда.
+#commands use $P_CPUS/$NEIRO_NCPU из profile.sh, task-imprint идёт только по P-ядрам.
+validate|make test && touch "$RUN_DIR/validate.done"|$RUN_DIR/validate.done|1800|1
+task_prep|python3 tools/prep_task_bpe.py --spec 'dialog.core.txt:4,mathanalysis.short.txt:2,enru.core.txt:1' --lm-replay 60 --lm-replay-ids kokan/ru_v02/ids/ids.nrw --out-dir kokan/ru_v02/tasks_dlg15 --W 128 && touch "$RUN_DIR/task_prep.done"|$RUN_DIR/task_prep.done|900|1
+task_imprint|NEIRO_NCPU=$NEIRO_NCPU NEIROMANTIK_SEED=1337 NEIROMANTIK_LR_EFF=0.2 NEIROMANTIK_PICK=best NEIROMANTIK_SAVE_EVERY=20 NEIROMANTIK_DECAY=0.995 NEIROMANTIK_CLIP=1.0 tools/train_v4_resume.sh kokan/weights/neiromantik-1.5-task-auto kokan/ru_v02/tasks_dlg15/ids.nrw kokan/ru_v02/tasks_dlg15/ids_val.nrw 200 > "$RUN_DIR/task_imprint.txt" 2>&1 && touch "$RUN_DIR/task_imprint.done"|$RUN_DIR/task_imprint.done|86400|2
+lm_val|taskset -c $P_CPUS env NEIRO_NCPU=$NEIRO_NCPU ./ni models/neiromantik/eval_v3.nr kokan/weights/neiromantik-1.5-task-auto/best kokan/book_stream/val_ids.nrw > "$RUN_DIR/lm_val.txt" 2>&1 && touch "$RUN_DIR/lm_val.done"|$RUN_DIR/lm_val.done|3600|1
+gates|taskset -c $P_CPUS env NEIRO_NCPU=$NEIRO_NCPU NEIROMANTIK_GEN=models/neiromantik/generate_v2.nr tools/eval_nano1.sh kokan/weights/neiromantik-1.5-task-auto/best > "$RUN_DIR/gates.txt" 2>&1 && touch "$RUN_DIR/gates.done"|$RUN_DIR/gates.done|7200|1
