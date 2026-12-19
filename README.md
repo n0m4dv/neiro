@@ -6,18 +6,54 @@
 решением для обучения LLM**, доступным каждому, и довести алгоритмы
 построения и обучения нейросетей до уровня, где это действительно так.
 
-Статус на сегодня честный: по **скорости** neiro пока проигрывает Python/NumPy
-в 1.3–5.5× (целя «уложиться в 10× от OpenBLAS» — достигнута), но выигрывает
-в **независимости** (один статический ELF без libc/Python), **детерминизме**
-(бит-в-бит при `NCPU=1/8/28`) и **саморасширяемости** (self-hosting, встроенные
-TCP/HTTP/JSON, reverse-mode autograd).
+Статус на сегодня честный (чистые замеры 19.12.2026: страта OFF, f64,
+min из 5, taskset-изоляция; детали — `neiro_vs_python.md`, `start.md`):
+**matmul f64 single-core — neiro быстрее Python/NumPy в 2.5–2.9×**
+(E-ядро 15.3 vs 5.3 GFLOPS, P-ядро 22.2 vs 8.7; numpy слинкован с
+системным cblas 3.12.0), на 8 P-ядрах — паритет со здоровым OpenBLAS
+(233 GFLOPS, КПД 0.88, spec R2); **elementwise numpy быстрее в 1.5–3.9×**
+(честная слабость); реальные нагрузки: BPE-трен **139×** (побитово
+идентичный вывод). neiro выигрывает в **независимости** (один статический
+ELF без libc/Python), **детерминизме** (бит-в-бит при `NCPU=1/8/28`) и
+**саморасширяемости** (self-hosting `nc.nr`, встроенный reverse-mode
+autograd tape — у numpy его нет вовсе). Стратегия — гибрид (D12): neiro =
+тренировочный compute-стек, python = eval/обвязка.
 
-**Текущая версия: `neiro 0.7.0.6 «autograd»`.** Продукт **neiro-product-v1**
-(декабрь 2026) — две верифицированные модели: **core** (soup_g, свободная
-генерация: dialog 118/118, math 38/38, enru-LM 214/214, enru-tool 214/214,
-mathbench 300/300 — ALL GREEN) и **longctx** (S1, длинные контексты:
-exact@512/1024/2048). Границы честные: core не обещает длинный контекст,
-longctx не обучался для свободного чата. Имя семейства моделей —
+## Бенчмарки: neiro vs Python/NumPy (19.12.2026, чистые замеры)
+
+Метод: f64, min из 5 прогонов, taskset-изоляция ядер, страта OFF;
+numpy = системный cblas 3.12.0 (НЕ bundled OpenBLAS). Полный отчёт —
+[`neiro_vs_python.md`](neiro_vs_python.md); лог и протокол — `start.md`.
+
+| Режим | neiro | numpy | Вердикт |
+|---|---|---|---|
+| matmul single E-ядро, N=1024 | **15.33 GF** | 5.3 GF | **neiro 2.9×** |
+| matmul single P-ядро, N=1024 | **22.15 GF** | 8.7 GF | **neiro 2.5×** |
+| matmul 8-core P-pool, N=2048 | **70.1 GF** | 7.3 GF* | neiro 9.6×* |
+| elementwise (addm, 3 режима) | 1.8-7.0 мс | **0.5-4.7 мс** | numpy 1.5-3.9× |
+| BPE-трен K=512 (побитово идентично) | **2.0 с** | 278 с | **neiro 139×** |
+
+\* numpy 8-core — дефект системной cblas на этой машине (отрицательный
+scaling 8.7→7.3), а не потолок OpenBLAS: со здоровым OpenBLAS паритет
+(spec R2: neiro 233 GFLOPS/8 P-ядер, КПД 0.88). Разброс neiro 8-core
+70-130 GF (clone-per-call variance).
+
+Неальные преимущества: встроенный autograd tape (у numpy нет — manual
+backward или torch), zero-dep (один `./ni` приносит вычислительное ядро —
+сломанный cblas живое предостережение), self-hosting (`self/nc.nr`
+neiro→x86-64). Честные слабости: elementwise, экосистема
+(torch/triton/профилеры), языковые западни.
+
+**Текущая версия: `neiro 0.7.0.8 «autograd»`.** Продукт **neiro-product-v1**
+(декабрь 2026) — текущий эталон весов **neiromantik-ep87** (core-гейты:
+dialog 99/118, math 38/38, enru-LM 214; tool 214 / mathbench 300 — E-ветка
+генератора, от весов не зависят) и **longctx**-аддон (S1, длинные контексты:
+exact@512/1024/2048). Границы честные (вердикты 19.12): ep87 = MEMORIZER на
+свободном тексте — book-val acc 4.97% ≈ униграмный уровень; core-гейты
+зелены, но обобщение не выучено исходно; ретрейн по рецепту generalization
+(full-window CE, free-text данные, гейт acc>20%) — следующий шаг (`start.md`,
+«ПЛАН ДАЛЬНЕЙШЕЙ РАБОТЫ», фазы 0-3). Предшественник core: soup_g
+(`neiromantik-1.5-lm-pass`, dialog 118/118 ALL GREEN). Имя семейства моделей —
 **neiromantik** (бренд-имя продукта); внутренние имена чекпоинтов и путей
 сохранены как есть (`kokan/weights/neiromantik-*`, `models/neiromantik/`).
 Подробности — `doc/quickstart_external.md`
@@ -47,12 +83,15 @@ longctx не обучался для свободного чата. Имя се�
   `kokan/weights/neiromantik-1.5-lm-pass/best` (core, 34M) и
   `kokan/weights/neiromantik-longctx-s1/best` (longctx, 67M — отдельный
   аддон-бандл). Контракты и метрики — `doc/neiro_product_two_model_v1.md`.
-- **v0.7.0.6 «autograd»** (текущая; ветка `v0.2`) — `rowslice(m,r0,n)`:
-  нативный срез строк с узлом ленты op=15 (backward раздаёт градиент в
-  строки исходной матрицы) — замена циклу `setat`, где градиент не текёл
-  (строки эмбеддингов, наконец, обучаются). Линия 0.7.0.0–0.7.0.5:
-  long-context (`attn` tile 512, `matcap`, opt-in `gpumatmul` через CUDA-
-  демон), KV-кэш (`generate_kv.nr`, пачки по 512), `relu`/`sigmoid` в ленте.
+- **v0.7.0.8 «autograd»** (текущая; ветка `v0.2`) — `attn_causal_tiled
+  (q,k,v,sc)`: causal-native обучаемая тайловая attention (tape op=17,
+  backward flash-пересчётом: T=16384 D=256 fwd+bwd = 0.64 ГБ RSS) —
+  curriculum Babata ≥16384; `version()`. Линия 0.7.0.6–0.7.0.7:
+  `rowslice(m,r0,n)` (op=15 — строки эмбеддингов, наконец, обучаются) и
+  `attn_tiled(q,k,v,mask,sc)` (op=16, режим B кольцо `kv_stride`).
+  Линия 0.7.0.0–0.7.0.5: long-context (`attn` tile 512, `matcap`, opt-in
+  `gpumatmul` через CUDA-демон), KV-кэш (`generate_kv.nr`, пачки по 512),
+  `relu`/`sigmoid` в ленте.
 - **v0.6.7.2 «unified model»** (ветка `v0.6`) — фикс autograd-ленты:
   `relu`/`sigmoid` теперь записываются (op 12/13) и имеют backward;
   `gradcheck.nr` проходит в режимах relu и tanh (183/183).
@@ -100,8 +139,9 @@ longctx не обучался для свободного чата. Имя се�
   в `addm`/`subm`/`mulm`; три целевых примера (`examples/xor.nr`,
   `classify.nr`, `transformer.nr`) и таблица в `start.md`; эталоны на
   чистом Python без NumPy (`*_pure.py`) и счёт токенов (tiktoken).
-  Итог: по скорости 2.5–5.5× медленнее (цель ≤10×) ✅; по краткости
-  **цель не достигнута по обоим знаменателям** — против NumPy+OpenBLAS
+  Итог: по скорости 2.5–5.5× медленнее (цель ≤10×) ✅ (исторический замер
+  того этапа; актуальные бенчи — статус в шапке и `neiro_vs_python.md`);
+  по краткости **цель не достигнута по обоим знаменателям** — против NumPy+OpenBLAS
   neiro длиннее в 1.5–2.2×, против чистого Python 0.86–1.15× (цель 2–3×
   короче), токенов больше NumPy в 1.22–1.52×.
 - v0.3.0: **self-hosting** (`self/nc.nr`, `ni self`, fixed point),
@@ -297,9 +337,10 @@ Makefile        сборка и тесты
   выбор модели на лету).
 - **v0.7.0 ✅ «long-context» + продукт** — ветка `v0.2`: tiled `attn`
   (память O(T) вместо O(T²)), `matcap`-преflight, opt-in `gpumatmul`
-  (CUDA-демон, tape op=1), KV-кэш-генерация, `rowslice` (0.7.0.6);
-  **neiro-product-v1** — две модели (core soup_g + longctx S1), полные
-  гейты, релиз с продуктовой моделью.
+  (CUDA-демон, tape op=1), KV-кэш-генерация, `rowslice` (0.7.0.6, op=15),
+  `attn_tiled` (0.7.0.7, op=16), `attn_causal_tiled` (0.7.0.8, op=17
+  flash-backward T≥16384); **neiro-product-v1** — модели (core +
+  longctx S1), полные гейты, релиз с продуктовой моделью.
 - **v1.0** — self-hosting, `upgrade` с обучением весов, нативный
   LLM-клиент, профилировщик.
 
