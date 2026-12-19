@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>neiromantik · чат</title>
+<style>
+  :root{--bg:#0f1115;--panel:#171a21;--panel2:#1e222b;--panel3:#141820;--text:#e7eaf0;--muted:#9aa3b2;--accent:#6ea8fe;--user:#243b53;--bot:#1f2a22;--border:#2a2f3a;--warn:#f0c36d;--danger:#ff6b6b;--ok:#4cc38a}
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+  .app{height:100vh;display:flex}
+  .sidebar{width:300px;min-width:240px;border-right:1px solid var(--border);background:var(--panel3);display:flex;flex-direction:column}
+  .side-head{padding:12px;border-bottom:1px solid var(--border);display:flex;gap:8px;align-items:center}
+  .side-head button{flex:1}
+  .sessions{flex:1;overflow:auto;padding:8px;display:flex;flex-direction:column;gap:6px}
+  .sess{padding:10px;border:1px solid var(--border);border-radius:10px;background:var(--panel2);cursor:pointer}
+  .sess.active{border-color:#3f6fb3;background:#1c2738}
+  .sess .title{font-weight:600;font-size:14px;margin-bottom:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sess .meta{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sess .actions{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
+  .sess .actions button{padding:4px 8px;font-size:12px;border-radius:7px}
+  .main{flex:1;min-width:0;display:flex;flex-direction:column}
+  header{padding:14px 18px;border-bottom:1px solid var(--border);background:var(--panel);display:flex;gap:12px;align-items:center;justify-content:space-between}
+  header h1{font-size:16px;margin:0;font-weight:600} header .sub{color:var(--muted);font-size:13px}
+  .head-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  #statusbar{padding:8px 18px;background:#121826;border-bottom:1px solid var(--border);color:var(--muted);font-size:13px;min-height:36px;display:flex;align-items:center;gap:8px}
+  .dot{width:8px;height:8px;border-radius:50%;background:#555;flex:0 0 auto}
+  .dot.busy{background:var(--warn);box-shadow:0 0 0 0 rgba(240,195,109,.6);animation:pulse 1.2s infinite}
+  .dot.ok{background:var(--ok)} .dot.err{background:var(--danger)}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(240,195,109,.6)}70%{box-shadow:0 0 0 8px rgba(240,195,109,0)}100%{box-shadow:0 0 0 0 rgba(240,195,109,0)}}
+  #chat{flex:1;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:12px}
+  .msg{max-width:78%;padding:10px 12px;border:1px solid var(--border);border-radius:12px;white-space:pre-wrap;word-wrap:break-word}
+  .msg.user{align-self:flex-end;background:var(--user)}
+  .msg.bot{align-self:flex-start;background:var(--bot)}
+  .msg .role{font-size:12px;color:var(--muted);margin-bottom:4px}
+  .msg.system{align-self:center;max-width:100%;background:transparent;border-style:dashed;color:var(--muted);font-size:13px}
+  form{display:flex;gap:10px;padding:14px 18px;border-top:1px solid var(--border);background:var(--panel)}
+  textarea{flex:1;resize:none;min-height:44px;max-height:160px;padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:var(--panel2);color:var(--text);font:inherit}
+  button{padding:8px 12px;border-radius:10px;border:1px solid #35507a;background:#22324a;color:var(--text);font-weight:600;cursor:pointer}
+  button.small{padding:6px 10px;font-size:13px}
+  button.danger{border-color:#6b3030;background:#3a1f1f}
+  button:disabled{opacity:.5;cursor:not-allowed}
+  select{max-width:260px;padding:7px 9px;border-radius:9px;border:1px solid var(--border);background:var(--panel2);color:var(--text);font:inherit}
+  .hint{color:var(--muted);font-size:12px;padding:0 18px 10px;background:var(--panel)}
+  .empty{margin:auto;max-width:560px;text-align:center;color:var(--muted);padding:24px}
+  .empty h2{color:var(--text);font-size:18px;margin:0 0 8px}
+  @media (max-width: 800px){.app{flex-direction:column}.sidebar{width:100%;max-height:35vh;border-right:none;border-bottom:1px solid var(--border)}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="side-head">
+      <button id="newSessionBtn">+ Новый чат</button>
+    </div>
+    <div class="sessions" id="sessionsList"></div>
+  </aside>
+  <div class="main">
+    <header>
+      <div>
+        <h1 id="chatTitle">neiromantik · локальный чат</h1>
+        <div class="sub" id="modelinfo">подключение к /api…</div>
+      </div>
+      <div class="head-actions">
+        <select id="modelSelect" class="small" title="Модель сервера"></select>
+        <button id="switchModelBtn" class="small" title="Переключить сервер на выбранную модель">Сменить</button>
+        <button id="closeSessionBtn" class="small" title="Закрыть активную сессию (диалог сохранён)">Закрыть</button>
+        <button id="exportSessionBtn" class="small" title="Экспортировать сессию в JSON">Экспорт</button>
+        <button id="deleteSessionBtn" class="small danger" title="Удалить сессию">Удалить</button>
+        <div class="sub"><a href="/tools" style="color:#9ec1ff;text-decoration:none;font-weight:600">Инструменты</a></div>
+      </div>
+    </header>
+    <div id="statusbar"><span class="dot" id="dot"></span><span id="status">Готов к работе</span></div>
+    <div id="chat"></div>
+    <div class="hint" id="hint">Сессии сохраняются на сервере (kokan/chat_sessions). Переход в «Инструменты» и возврат не теряет диалог — откройте сессию снова или вернитесь по ссылке с #session=…</div>
+    <form id="form">
+      <textarea id="input" placeholder="Напишите сообщение… (Enter — отправить, Shift+Enter — новая строка)" rows="2"></textarea>
+      <button id="send" type="submit">Отправить</button>
+    </form>
+  </div>
+</div>
+<script>
+const chat = document.getElementById('chat');
+const form = document.getElementById('form');
+const input = document.getElementById('input');
+const sendBtn = document.getElementById('send');
+const statusEl = document.getElementById('status');
+const dot = document.getElementById('dot');
+const modelinfo = document.getElementById('modelinfo');
+const sessionsList = document.getElementById('sessionsList');
+const chatTitle = document.getElementById('chatTitle');
+const newSessionBtn = document.getElementById('newSessionBtn');
+const closeSessionBtn = document.getElementById('closeSessionBtn');
+const exportSessionBtn = document.getElementById('exportSessionBtn');
+const deleteSessionBtn = document.getElementById('deleteSessionBtn');
+const modelSelect = document.getElementById('modelSelect');
+const switchModelBtn = document.getElementById('switchModelBtn');
+
+let busy = false;
+let sessions = [];
+let current = null; // full session object {id,title,messages,...}
+let serverModel = 'neiromantik';
+let serverModelDir = '';
+
+function esc(s){ return String(s == null ? '' : s); }
+function nowIso(){ return new Date().toISOString(); }
+function setStatus(text, mode){ statusEl.textContent = text; dot.className = 'dot' + (mode ? ' ' + mode : ''); }
+
+function setHashSession(id){
+  if(id){ location.hash = 'session=' + encodeURIComponent(id); }
+  else { history.replaceState(null, '', location.pathname + location.search); }
+}
+function getHashSession(){
+  const m = (location.hash||'').match(/session=([^&]+)/);
+  return m ? decodeURIComponent(m[1]) : '';
+}
+
+function addMsg(role, text){
+  const d = document.createElement('div');
+  d.className = 'msg ' + role;
+  const r = document.createElement('div'); r.className = 'role';
+  r.textContent = role === 'user' ? 'Вы' : (role === 'bot' ? 'Модель' : 'Система');
+  const b = document.createElement('div'); b.textContent = text;
+  d.appendChild(r); d.appendChild(b); chat.appendChild(d);
+  chat.scrollTop = chat.scrollHeight; return b;
+}
+
+function renderMessages(){
+  chat.innerHTML = '';
+  if(!current){
+    const e = document.createElement('div');
+    e.className = 'empty';
+    e.innerHTML = '<h2>Сессия не выбрана</h2><div>Создайте новый чат или откройте существующую сессию слева. История хранится на сервере и не теряется при переходе в «Инструменты».</div>';
+    chat.appendChild(e);
+    chatTitle.textContent = 'neiromantik · локальный чат';
+    input.disabled = true; sendBtn.disabled = true;
+    exportSessionBtn.disabled = true; deleteSessionBtn.disabled = true; closeSessionBtn.disabled = true;
+    return;
+  }
+  chatTitle.textContent = current.title || 'Чат';
+  input.disabled = false; sendBtn.disabled = false;
+  exportSessionBtn.disabled = false; deleteSessionBtn.disabled = false; closeSessionBtn.disabled = false;
+  const msgs = current.messages || [];
+  if(msgs.length === 0){
+    addMsg('system', 'Новая сессия. Сообщения сохраняются автоматически.');
+  } else {
+    for(const m of msgs){
+      if(m.role === 'user') addMsg('user', m.content || '');
+      else if(m.role === 'assistant') addMsg('bot', m.content || '');
+      else addMsg('system', m.content || '');
+    }
+  }
+}
+
+function renderSessions(){
+  sessionsList.innerHTML = '';
+  if(!sessions.length){
+    const d = document.createElement('div');
+    d.className = 'meta'; d.style.padding = '8px'; d.style.color = 'var(--muted)';
+    d.textContent = 'Нет сохранённых сессий';
+    sessionsList.appendChild(d); return;
+  }
+  for(const s of sessions){
+    const d = document.createElement('div');
+    d.className = 'sess' + (current && current.id === s.id ? ' active' : '');
+    const t = document.createElement('div'); t.className = 'title'; t.textContent = s.title || s.id;
+    const m = document.createElement('div'); m.className = 'meta';
+    const dt = s.updated_at || s.created_at || '';
+    m.textContent = (s.message_count || 0) + ' сообщ. · ' + dt;
+    d.appendChild(t); d.appendChild(m);
+    d.addEventListener('click', (e)=>{ if(e.target && e.target.tagName === 'BUTTON') return; openSession(s.id); });
+    const actions = document.createElement('div'); actions.className = 'actions';
+    const bOpen = document.createElement('button'); bOpen.textContent = 'Открыть'; bOpen.className='small';
+    bOpen.addEventListener('click', (e)=>{ e.stopPropagation(); openSession(s.id); });
+    const bExp = document.createElement('button'); bExp.textContent = 'Экспорт'; bExp.className='small';
+    bExp.addEventListener('click', (e)=>{ e.stopPropagation(); exportSession(s.id); });
+    const bDel = document.createElement('button'); bDel.textContent = 'Удалить'; bDel.className='small danger';
+    bDel.addEventListener('click', (e)=>{ e.stopPropagation(); deleteSession(s.id); });
+    actions.appendChild(bOpen); actions.appendChild(bExp); actions.appendChild(bDel);
+    d.appendChild(actions);
+    sessionsList.appendChild(d);
+  }
+}
+
+async function api(path, opts){
+  const r = await fetch(path, opts);
+  const txt = await r.text();
+  let j = null;
+  try{ j = txt ? JSON.parse(txt) : null; }catch(_){ j = null; }
+  if(!r.ok){
+    const msg = (j && (j.error || j.message)) ? (j.error || j.message) : ('HTTP ' + r.status);
+    throw new Error(msg);
+  }
+  return j;
+}
+
+async function loadModelInfo(){
+  try{
+    const j = await api('/api/current');
+    serverModel = j.model || 'neiromantik';
+    serverModelDir = j.path || '';
+    modelinfo.textContent = 'модель: ' + serverModel + (serverModelDir ? ' · ' + serverModelDir : '');
+    if(serverModelDir){
+      const opt = Array.from(modelSelect.options).find(o => o.value === serverModelDir);
+      if(opt){ modelSelect.value = serverModelDir; }
+      else {
+        const extra = document.createElement('option');
+        extra.value = serverModelDir;
+        extra.textContent = serverModelDir + ' (текущая)';
+        modelSelect.appendChild(extra);
+        modelSelect.value = serverModelDir;
+      }
+    }
+  }catch(e){
+    modelinfo.textContent = 'сервер недоступен';
+  }
+}
+
+async function loadModels(){
+  try{
+    const j = await api('/api/models');
+    const models = j.models || [];
+    modelSelect.innerHTML = '';
+    for(const m of models){
+      const opt = document.createElement('option');
+      opt.value = m.path;
+      opt.textContent = (m.name || m.path) + (m.recommended ? ' (рекомендуется)' : '');
+      modelSelect.appendChild(opt);
+    }
+    const want = serverModelDir || j.suggested || (models[0] ? models[0].path : '');
+    if(want && !Array.from(modelSelect.options).some(o => o.value === want)){
+      const extra = document.createElement('option');
+      extra.value = want;
+      extra.textContent = want + ' (текущая)';
+      modelSelect.appendChild(extra);
+    }
+    if(want){ modelSelect.value = want; }
+    switchModelBtn.disabled = !modelSelect.value || !models.length;
+  }catch(e){
+    switchModelBtn.disabled = true;
+    setStatus('Не удалось получить список моделей: ' + e.message, 'err');
+  }
+}
+
+async function switchModel(){
+  const path = modelSelect.value;
+  if(!path || !confirm('Переключить сервер на модель:\n' + path + ' ?')) return;
+  switchModelBtn.disabled = true;
+  setStatus('Переключение модели…', 'busy');
+  try{
+    await api('/api/select', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({path: path})});
+    await loadModelInfo();
+    if(current){
+      current.model = serverModel;
+      current.model_dir = serverModelDir;
+      await saveCurrentSession();
+    }
+    setStatus('Модель переключена: ' + serverModelDir, 'ok');
+  }catch(e){
+    setStatus('Не удалось переключить модель: ' + e.message, 'err');
+  }finally{
+    switchModelBtn.disabled = false;
+  }
+}
+
+async function loadSessions(){
+  try{
+    const j = await api('/api/sessions');
+    sessions = (j && j.sessions) ? j.sessions : [];
+  }catch(e){ sessions = []; }
+  renderSessions();
+}
+
+async function createSession(){
+  try{
+    const j = await api('/api/sessions', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({title:'Новый чат', model: serverModel, model_dir: serverModelDir})});
+    await loadSessions();
+    await openSession(j.id);
+    setStatus('Создана новая сессия', 'ok');
+  }catch(e){ setStatus('Не удалось создать сессию: ' + e.message, 'err'); }
+}
+
+async function openSession(id){
+  if(!id) return;
+  try{
+    const j = await api('/api/sessions/' + encodeURIComponent(id));
+    if(j && j.error) throw new Error(j.error);
+    current = j;
+    if(!current.messages) current.messages = [];
+    setHashSession(current.id);
+    renderMessages();
+    renderSessions();
+    setStatus('Сессия открыта', 'ok');
+  }catch(e){ setStatus('Не удалось открыть сессию: ' + e.message, 'err'); }
+}
+
+function closeSession(){
+  if(!current) return;
+  current = null;
+  setHashSession('');
+  renderMessages();
+  renderSessions();
+  setStatus('Сессия закрыта (сохранена на сервере)', 'ok');
+}
+
+async function saveCurrentSession(){
+  if(!current) return;
+  current.updated_at = nowIso();
+  try{
+    await api('/api/sessions/' + encodeURIComponent(current.id), {method:'PUT', headers:{'Content-Type':'application/json'}, body: JSON.stringify(current)});
+    await loadSessions();
+  }catch(e){ setStatus('Ошибка сохранения сессии: ' + e.message, 'err'); }
+}
+
+async function deleteSession(id){
+  const target = id || (current ? current.id : null);
+  if(!target) return;
+  if(!confirm('Удалить сессию "' + target + '"? Это действие необратимо.')) return;
+  try{
+    await api('/api/sessions/' + encodeURIComponent(target), {method:'DELETE'});
+    if(current && current.id === target){ current = null; setHashSession(''); renderMessages(); }
+    await loadSessions();
+    setStatus('Сессия удалена', 'ok');
+  }catch(e){ setStatus('Не удалось удалить: ' + e.message, 'err'); }
+}
+
+function exportSession(id){
+  const target = id || (current ? current.id : null);
+  if(!target) return;
+  const url = '/api/sessions/' + encodeURIComponent(target) + '/export';
+  const a = document.createElement('a');
+  a.href = url; a.download = target + '.json';
+  document.body.appendChild(a); a.click(); a.remove();
+  setStatus('Экспорт запущен', 'ok');
+}
+
+function buildContextPrompt(msgs){
+  // Формируем текстовый контекст для символьного LM (ограниченное окно). Берём хвост диалога.
+  const maxChars = 1800;
+  let lines = [];
+  for(const m of (msgs||[])){
+    const role = m.role === 'user' ? 'User' : (m.role === 'assistant' ? 'Assistant' : 'System');
+    const content = (m.content || '').replace(/\s+/g, ' ').trim();
+    if(!content) continue;
+    lines.push(role + ': ' + content);
+  }
+  let text = lines.join('\n');
+  if(text.length > maxChars){ text = text.slice(text.length - maxChars); }
+  text += '\nAssistant:';
+  return text;
+}
+
+form.addEventListener('submit', async (e)=>{
+  e.preventDefault();
+  const text = input.value.trim();
+  if(!text || busy) return;
+  if(!current){
+    await createSession();
+    if(!current){ setStatus('Сначала создайте сессию', 'err'); return; }
+  }
+  input.value = '';
+  const userMsg = {role:'user', content:text, ts: nowIso()};
+  current.messages.push(userMsg);
+  // авто-название по первому сообщению
+  if(!current.title || current.title === 'Новый чат'){
+    current.title = text.length > 40 ? text.slice(0,40) + '…' : text;
+  }
+  renderMessages();
+  await saveCurrentSession();
+
+  busy = true; sendBtn.disabled = true; input.disabled = true;
+  setStatus('Запрос отправлен, модель генерирует ответ (CPU)…', 'busy');
+  try{
+    const prompt = buildContextPrompt(current.messages);
+    const r = await fetch('/api/chat', {
+      method: 'POST', headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({model: serverModel, prompt: prompt, messages: current.messages, stream:false, session_id: current.id})
+    });
+    const txt = await r.text();
+    let j = null; try{ j = txt ? JSON.parse(txt) : null; }catch(_){ j = null; }
+    if(!r.ok){ throw new Error((j && (j.error||j.message)) ? (j.error||j.message) : ('HTTP '+r.status)); }
+    const ans = (j && j.message && j.message.content != null) ? j.message.content : (j && j.response != null ? j.response : txt);
+    const botMsg = {role:'assistant', content: ans === '' ? '(пустой ответ)' : ans, ts: nowIso()};
+    current.messages.push(botMsg);
+    renderMessages();
+    await saveCurrentSession();
+    setStatus('Ответ получен и сохранён', 'ok');
+  }catch(err){
+    addMsg('system', 'Ошибка: ' + err.message);
+    setStatus('Ошибка при запросе: ' + err.message, 'err');
+  }finally{
+    busy = false; sendBtn.disabled = !current; input.disabled = !current; input.focus();
+  }
+});
+
+input.addEventListener('keydown', (e)=>{ if(e.key==='Enter' && !e.shiftKey){ e.preventDefault(); form.requestSubmit(); }});
+
+newSessionBtn.addEventListener('click', createSession);
+closeSessionBtn.addEventListener('click', closeSession);
+deleteSessionBtn.addEventListener('click', ()=>deleteSession());
+exportSessionBtn.addEventListener('click', ()=>exportSession());
+switchModelBtn.addEventListener('click', switchModel);
+window.addEventListener('hashchange', ()=>{ const id = getHashSession(); if(id && (!current || current.id !== id)) openSession(id); });
+
+(async function init(){
+  await loadModelInfo();
+  await loadModels();
+  await loadSessions();
+  const hid = getHashSession();
+  if(hid){ await openSession(hid); }
+  else { renderMessages(); setStatus('Готов к работе', 'ok'); }
+})();
+</script>
+</body>
+</html>

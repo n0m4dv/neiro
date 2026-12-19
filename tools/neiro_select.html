@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>neiro · выбор модели</title>
+<style>
+  :root{--bg:#0f1115;--panel:#171a21;--panel2:#1e222b;--text:#e7eaf0;--muted:#9aa3b2;--accent:#6ea8fe;--border:#2a2f3a;--ok:#4cc38a;--warn:#f0c36d}
+  *{box-sizing:border-box} body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+  .wrap{max-width:920px;margin:0 auto;padding:24px 18px}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px 18px 14px}
+  h1{margin:0 0 6px;font-size:20px} .sub{color:var(--muted);margin:0 0 16px}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 14px}
+  button{padding:10px 14px;border-radius:10px;border:1px solid #35507a;background:#22324a;color:var(--text);font-weight:600;cursor:pointer}
+  button.primary{background:#2b4f86;border-color:#3f6fb3}
+  button:disabled{opacity:.5;cursor:not-allowed}
+  .hint{color:var(--muted);font-size:13px}
+  .list{display:flex;flex-direction:column;gap:8px;margin-top:8px;max-height:55vh;overflow:auto;padding-right:4px}
+  .item{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--panel2);cursor:pointer}
+  .item:hover{border-color:#3a465a}
+  .item.recommended{border-color:#3b6a4e;background:#18231d}
+  .item input{margin-top:3px}
+  .meta{font-size:13px;color:var(--muted);margin-top:2px;word-break:break-all}
+  .badge{display:inline-block;font-size:11px;padding:2px 7px;border-radius:999px;background:#23422f;color:#9fe0bf;margin-left:6px;vertical-align:middle}
+  #status{margin-top:12px;color:var(--muted);min-height:22px}
+  #status.err{color:#ff8f8f} #status.ok{color:var(--ok)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>Запуск neiro-сервера</h1>
+    <p class="sub">Выберите модель до полного запуска сервера. После выбора будет запущен чат/инференс выбранной модели.</p>
+    <div class="row">
+      <button id="start" class="primary" disabled>Запустить выбранную модель</button>
+      <button id="refresh" type="button">Обновить список</button>
+      <span class="hint" id="count"></span>
+    </div>
+    <div id="suggestion" class="hint"></div>
+    <div id="list" class="list"></div>
+    <div id="status">Загрузка списка моделей…</div>
+  </div>
+</div>
+<script>
+const listEl = document.getElementById('list');
+const startBtn = document.getElementById('start');
+const refreshBtn = document.getElementById('refresh');
+const statusEl = document.getElementById('status');
+const countEl = document.getElementById('count');
+const suggestionEl = document.getElementById('suggestion');
+let selected = null;
+let models = [];
+
+function esc(s){ return String(s==null?'':s); }
+function setStatus(t, cls){ statusEl.textContent = t; statusEl.className = cls||''; }
+
+function render(){
+  listEl.innerHTML = '';
+  models.forEach((m, idx)=>{
+    const id = 'm' + idx;
+    const div = document.createElement('label');
+    div.className = 'item' + (m.recommended ? ' recommended' : '');
+    const radio = document.createElement('input');
+    radio.type = 'radio'; radio.name = 'model'; radio.value = m.path; radio.id = id;
+    if(selected === m.path) radio.checked = true;
+    radio.addEventListener('change', ()=>{ selected = m.path; startBtn.disabled = !selected; });
+    const body = document.createElement('div');
+    const title = document.createElement('div');
+    title.innerHTML = '<b>' + esc(m.name || m.path) + '</b>' + (m.recommended ? '<span class="badge">рекомендуется</span>' : '');
+    const meta = document.createElement('div'); meta.className = 'meta';
+    const parts = [];
+    if(m.path) parts.push(m.path);
+    if(m.epoch) parts.push('epoch_run=' + m.epoch);
+    if(m.val_loss) parts.push('val_loss=' + m.val_loss);
+    if(m.v) parts.push('V=' + m.v);
+    if(m.shape) parts.push(m.shape);
+    meta.textContent = parts.join(' · ');
+    body.appendChild(title); body.appendChild(meta);
+    div.appendChild(radio); div.appendChild(body);
+    listEl.appendChild(div);
+  });
+  countEl.textContent = models.length ? ('найдено: ' + models.length) : '';
+  startBtn.disabled = !selected;
+}
+
+async function load(){
+  setStatus('Загрузка списка моделей…', '');
+  startBtn.disabled = true; selected = null;
+  try{
+    const r = await fetch('/api/models'); const j = await r.json();
+    models = j.models || [];
+    selected = j.suggested || (models[0] ? models[0].path : null);
+    suggestionEl.textContent = j.suggested ? ('Предложение: ' + j.suggested) : '';
+    render();
+    setStatus(models.length ? 'Выберите модель и нажмите «Запустить».' : 'Модели не найдены. Проверьте kokan/weights и kokan/model.', models.length ? '' : 'err');
+  }catch(e){
+    models = []; render();
+    setStatus('Не удалось получить список моделей: ' + e.message, 'err');
+  }
+}
+
+startBtn.addEventListener('click', async ()=>{
+  if(!selected) return;
+  startBtn.disabled = true; refreshBtn.disabled = true;
+  setStatus('Запуск модели: ' + selected + ' …', '');
+  try{
+    const r = await fetch('/api/select', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({path: selected})});
+    const j = await r.json();
+    if(!r.ok || j.error){ throw new Error(j.error || ('HTTP ' + r.status)); }
+    setStatus('Модель запущена. Переход к чату…', 'ok');
+    setTimeout(()=>{ window.location.href = '/'; }, 400);
+  }catch(e){
+    setStatus('Ошибка запуска: ' + e.message, 'err');
+    startBtn.disabled = false; refreshBtn.disabled = false;
+  }
+});
+refreshBtn.addEventListener('click', load);
+load();
+</script>
+</body>
+</html>

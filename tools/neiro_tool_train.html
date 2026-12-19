@@ -1,0 +1,14 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Обучение neiromantik · neiro tools</title>
+<style>body{margin:0;font:15px/1.45 system-ui,sans-serif;background:#0f1115;color:#e7eaf0}.wrap{max-width:980px;margin:0 auto;padding:18px}.card{background:#171a21;border:1px solid #2a2f3a;border-radius:12px;padding:16px;margin-top:12px}a{color:#9ec1ff}pre{background:#0b0d12;border:1px solid #2a2f3a;border-radius:10px;padding:12px;overflow:auto;white-space:pre-wrap}.muted{color:#9aa3b2}.warn{color:#f0c36d}</style>
+</head><body><div class="wrap">
+  <div><a href="/tools">← Инструменты</a> · <a href="/">Чат</a></div>
+  <h1>Обучение neiromantik (train)</h1>
+  <div class="muted">Дообучение/обучение символьной модели neiromantik на текстовом корпусе с сохранением чекпоинтов, метрик и resume из <code>best</code>.</div>
+  <div class="card"><h3>Консольная команда</h3><pre>./ni models/neiromantik/train.nr &lt;corpus&gt; &lt;epochs&gt; &lt;weights_dir&gt; [resume|fresh] [D] [Dff] [T] ...
+
+# пример (P-ядра, как в проекте):
+taskset -c 0,2,4,6,8,10,12,14 env NEIRO_NCPU=8 NEIROMANTIK_SNAP=10 NEIROMANTIK_KEEP=3 \
+  ./ni models/neiromantik/train.nr kokan/data.books.txt 33 kokan/weights/neiromantik-books best 128 256 128</pre></div>
+  <div class="card"><h3>Веб-запуск</h3><p class="warn"><b>Отключён в веб-интерфейсе.</b> Обучение — тяжёлый и длительный процесс: использует P-ядра, много RAM/времени, может конфликтовать с активным прогоном и вызывать OOM. Запускайте только вручную из консоли по правилам проекта (<code>start.md</code>, профили <code>profile_p</code>/<code>task_heavy_p</code>), не дублируйте активный запуск и контролируйте <code>ps</code>/лог/<code>best/meta.txt</code>.</p></div>
+</div></body></html>

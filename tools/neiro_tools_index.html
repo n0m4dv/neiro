@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>neiro · Инструменты</title>
+<style>
+:root{--bg:#0f1115;--panel:#171a21;--card:#1b202a;--text:#e7eaf0;--muted:#9aa3b2;--accent:#6ea8fe;--border:#2a2f3a;--ok:#4cc38a;--warn:#f0c36d}
+*{box-sizing:border-box} body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:1100px;margin:0 auto;padding:18px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;background:var(--panel);border:1px solid var(--border);border-radius:12px;margin-bottom:16px}
+h1{margin:0;font-size:18px} .sub{color:var(--muted);font-size:13px}
+a{color:#9ec1ff;text-decoration:none} a:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px}
+.card h3{margin:0 0 6px;font-size:16px} .card p{margin:0 0 10px;color:var(--muted);font-size:14px}
+.meta{font-size:12px;color:var(--muted)} .tag{display:inline-block;font-size:11px;padding:2px 8px;border:1px solid var(--border);border-radius:999px;margin-right:6px;color:#c9d4e5}
+.tag.web{border-color:#2f5b3d;color:#9fe0b8} .tag.cli{border-color:#5b4a2f;color:#f0d59a} .tag.heavy{border-color:#5b2f2f;color:#f2aaaa}
+.note{margin-top:14px;padding:12px 14px;border:1px dashed var(--border);border-radius:10px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Инструменты neiro</h1><div class="sub">Консольные инструменты и их веб-оболочки (каждый — на отдельной странице)</div></div>
+    <div><a href="/">← Чат</a></div>
+  </header>
+
+  <div class="grid">
+    <div class="card"><h3><a href="/tools/ui">UI: статус neiro</a></h3><p>Версия, железо/профиль, метрики nano (books/max), история, лог, ETA и процессы обучения.</p><div><span class="tag web">web-запуск</span><span class="tag">quick</span></div><div class="meta">Консоль: <code>./ni ui [ru|en] [once|watch] [target_epochs]</code></div></div>
+
+    <div class="card"><h3><a href="/tools/hw">Аппаратный профиль (hw)</a></h3><p>Сводка по CPU/P/E/SMT, RAM, governor, GPU/VRAM, affinity и эффективным параметрам.</p><div><span class="tag web">web-запуск</span><span class="tag">quick</span></div><div class="meta">Консоль: <code>sh tools/hw.sh</code> / <code>make hw</code></div></div>
+
+    <div class="card"><h3><a href="/tools/profile">Профили CPU (profile)</a></h3><p>Профили P/physical/logical/E и готовые команды запуска под текущую машину.</p><div><span class="tag web">web-запуск</span><span class="tag">quick</span></div><div class="meta">Консоль: <code>sh tools/profile.sh</code> / <code>make profile</code></div></div>
+
+    <div class="card"><h3><a href="/tools/probe">Проверка API сервера (neiro_probe)</a></h3><p>Проверяет Ollama-совместимый API neiro_serve: /api/tags, /api/version, /api/generate, /api/chat.</p><div><span class="tag web">web-запуск</span><span class="tag">quick</span></div><div class="meta">Консоль: <code>./ni tools/neiro_probe.nr [port]</code></div></div>
+
+    <div class="card"><h3><a href="/tools/generate">Генерация neiromantik</a></h3><p>Символьная генерация текста моделью neiromantik из указанного каталога весов.</p><div><span class="tag web">web-запуск</span><span class="tag">CPU</span></div><div class="meta">Консоль: <code>./ni models/neiromantik/generate.nr &lt;model_dir&gt; &lt;prompt&gt; [steps] ...</code></div></div>
+
+    <div class="card"><h3><a href="/tools/corpus_stats">Статистика корпуса</a></h3><p>Быстрый анализ текстового корпуса: символы, строки, уникальность, словарь, TTR.</p><div><span class="tag web">web-запуск</span><span class="tag">quick</span></div><div class="meta">Консоль: <code>./ni models/neiromantik/corpus_stats.nr &lt;path&gt;</code></div></div>
+
+    <div class="card"><h3><a href="/tools/gpu">GPU probe (gpu.sh)</a></h3><p>Проверка наличия CUDA/GPU и фактческий замер/диагностика (если доступно на машине).</p><div><span class="tag web">web-запуск</span><span class="tag">может быть долгим</span></div><div class="meta">Консоль: <code>sh tools/gpu.sh</code> / <code>make gpu</code></div></div>
+
+    <div class="card"><h3><a href="/tools/neiro_serve">Сервер neiro_serve</a></h3><p>Ollama-совместимый HTTP-сервер своей модели neiromantik (чат, /api, инструменты).</p><div><span class="tag cli">консоль</span><span class="tag">сервис</span></div><div class="meta">Консоль: <code>./ni tools/neiro_serve.nr [port]</code></div></div>
+
+    <div class="card"><h3><a href="/tools/train">Обучение neiromantik (train)</a></h3><p>Дообучение/обучение символьной модели. Тяжёлый процесс, требует P-ядер и контроля памяти.</p><div><span class="tag cli">только консоль</span><span class="tag heavy">тяжёлый</span></div><div class="meta">Консоль: <code>./ni models/neiromantik/train.nr &lt;corpus&gt; &lt;epochs&gt; &lt;weights&gt; ...</code></div></div>
+
+    <div class="card"><h3><a href="/tools/mathbench">Mathbench</a></h3><p>Held-out математический бенчмарк (tool-путь в generate.nr), разделы арифметики/алгебры.</p><div><span class="tag cli">только консоль</span><span class="tag">бенчмарк</span></div><div class="meta">Консоль: <code>make mathbench</code> / <code>./ni models/neiromantik/mathbench.nr ...</code></div></div>
+
+    <div class="card"><h3><a href="/tools/grow">Рост сети (grow)</a></h3><p>Эксперимент 3c: рост ширины скрытого слоя с сохранением функции и честное сравнение.</p><div><span class="tag cli">только консоль</span><span class="tag">эксперимент</span></div><div class="meta">Консоль: <code>./ni examples/grow.nr [nseeds] [max_epoch] [target] [H0] [grow_k]</code></div></div>
+
+    <div class="card"><h3><a href="/tools/weights_registry">Реестр весов (weights_registry)</a></h3><p>Прогрессия/реестр экспериментов и контрольных точек весов (3c, изолированные пути).</p><div><span class="tag cli">только консоль</span><span class="tag">утилита</span></div><div class="meta">Консоль: <code>./ni examples/weights_registry.nr ...</code></div></div>
+
+    <div class="card"><h3><a href="/tools/make_test">Тесты (make test)</a></h3><p>Полный набор проверок проекта (базовая линия). Может быть долгим и нагружать систему.</p><div><span class="tag cli">только консоль</span><span class="tag heavy">тяжёлый</span></div><div class="meta">Консоль: <code>make test</code></div></div>
+
+    <div class="card"><h3><a href="/tools/make_self">Self-host / fixed point (make self)</a></h3><p>Проверка самохостинга и воспроизводимости fixed point. Длительная операция.</p><div><span class="tag cli">только консоль</span><span class="tag heavy">тяжёлый</span></div><div class="meta">Консоль: <code>make self</code> / <code>sh tools/self.sh</code></div></div>
+  </div>
+
+  <div class="note">
+    <b>Примечание:</b> веб-запуск доступен для быстрых/безопасных инструментов (с таймаутом ~120 с на стороне сервера). Тяжёлые задачи (обучение, <code>make test</code>, <code>make self</code>) запускайте вручную в консоли, с учётом правил P/E-ядер и активных прогонов — чтобы не мешать обучению и не вызвать OOM.
+  </div>
+</div>
+</body>
+</html>

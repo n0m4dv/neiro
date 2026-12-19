@@ -1,0 +1,32 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI статус · neiro tools</title>
+<style>body{margin:0;font:15px/1.45 system-ui,sans-serif;background:#0f1115;color:#e7eaf0}.wrap{max-width:980px;margin:0 auto;padding:18px}.card{background:#171a21;border:1px solid #2a2f3a;border-radius:12px;padding:16px;margin-top:12px}a{color:#9ec1ff}code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}pre{background:#0b0d12;border:1px solid #2a2f3a;border-radius:10px;padding:12px;overflow:auto;white-space:pre-wrap}label{display:block;margin:8px 0 4px;color:#9aa3b2;font-size:13px}input,select{width:100%;max-width:360px;padding:8px 10px;border-radius:8px;border:1px solid #2a2f3a;background:#1e222b;color:#e7eaf0}button{margin-top:10px;padding:8px 14px;border-radius:8px;border:1px solid #35507a;background:#22324a;color:#e7eaf0;cursor:pointer}button:disabled{opacity:.5}.muted{color:#9aa3b2}.row{display:flex;gap:12px;flex-wrap:wrap}.row>div{flex:1;min-width:220px}</style>
+</head><body><div class="wrap">
+  <div><a href="/tools">← Инструменты</a> · <a href="/">Чат</a></div>
+  <h1>UI: статус neiro</h1>
+  <div class="muted">Сводный статус: версия, железо (cpuinfo), метрики neiromantik (max/books), meta/history, хвост лога, процессы train.nr, оценка темпа/ETA, progression, loadavg.</div>
+  <div class="card">
+    <h3>Консольная команда</h3>
+    <pre>./ni ui [ru|en] [once|watch] [target_epochs]</pre>
+    <p class="muted">Пример: <code>taskset -c 16-17 ./ni ui ru once 33</code> (лёгкая проверка на E-ядрах).</p>
+  </div>
+  <div class="card">
+    <h3>Веб-запуск (режим once)</h3>
+    <div class="row"><div><label>Язык</label><select id="lang"><option value="ru">ru</option><option value="en">en</option></select></div>
+    <div><label>Цель эпох для ETA (target_epochs, необязательно)</label><input id="tgt" placeholder="например 33"></div></div>
+    <button id="run">Запустить</button>
+    <p class="muted" id="st"></p>
+    <pre id="out">(вывод появится здесь)</pre>
+  </div>
+</div>
+<script>
+const out=document.getElementById('out'), st=document.getElementById('st'), btn=document.getElementById('run');
+btn.onclick=async()=>{
+  btn.disabled=true; st.textContent='Выполняется (таймаут сервера ~120 с)…'; out.textContent='';
+  try{
+    const r=await fetch('/api/tools/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({tool:'ui',arg:document.getElementById('lang').value,arg2:document.getElementById('tgt').value.trim()})});
+    const j=await r.json(); out.textContent=(j.output||j.error||JSON.stringify(j)); st.textContent=j.ok?'Готово':'Ошибка';
+  }catch(e){ out.textContent=String(e); st.textContent='Ошибка запроса'; }
+  btn.disabled=false;
+};
+</script></body></html>

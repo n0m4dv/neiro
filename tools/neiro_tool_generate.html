@@ -1,0 +1,21 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Генерация neiromantik · neiro tools</title>
+<style>body{margin:0;font:15px/1.45 system-ui,sans-serif;background:#0f1115;color:#e7eaf0}.wrap{max-width:980px;margin:0 auto;padding:18px}.card{background:#171a21;border:1px solid #2a2f3a;border-radius:12px;padding:16px;margin-top:12px}a{color:#9ec1ff}pre{background:#0b0d12;border:1px solid #2a2f3a;border-radius:10px;padding:12px;overflow:auto;white-space:pre-wrap}label{display:block;margin:8px 0 4px;color:#9aa3b2;font-size:13px}input,textarea{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #2a2f3a;background:#1e222b;color:#e7eaf0;font:inherit}textarea{min-height:90px}button{margin-top:10px;padding:8px 14px;border-radius:8px;border:1px solid #35507a;background:#22324a;color:#e7eaf0;cursor:pointer}button:disabled{opacity:.5}.muted{color:#9aa3b2}.row{display:flex;gap:12px;flex-wrap:wrap}.row>div{flex:1;min-width:220px}</style>
+</head><body><div class="wrap">
+  <div><a href="/tools">← Инструменты</a> · <a href="/">Чат</a></div>
+  <h1>Генерация neiromantik</h1>
+  <div class="muted">Символьная LM-генерация (char-level) из каталога весов модели. Выполняется на CPU; для длинных прогонов учитывайте нагрузку.</div>
+  <div class="card"><h3>Консольная команда</h3><pre>NEIROMANTIK_MODEL_DIR=... ./ni models/neiromantik/generate.nr &lt;model_dir&gt; &lt;prompt&gt; [steps] [temp] [top_k] [top_p] [seed]</pre>
+  <p class="muted">В веб-запуске используется модель сервера (<code>NEIROMANTIK_MODEL_DIR</code>, по умолчанию max/best), prompt и число шагов.</p></div>
+  <div class="card"><h3>Веб-запуск</h3>
+    <label>Prompt</label><textarea id="prompt">Привет, расскажи о себе</textarea>
+    <div class="row"><div><label>Шаги (num_predict/steps)</label><input id="steps" value="80"></div></div>
+    <button id="run">Сгенерировать</button>
+    <p class="muted" id="st"></p>
+    <pre id="out">(вывод появится здесь)</pre>
+  </div>
+</div>
+<script>
+const out=document.getElementById('out'),st=document.getElementById('st'),btn=document.getElementById('run');
+btn.onclick=async()=>{btn.disabled=true;st.textContent='Генерация на CPU (может занять время)…';out.textContent='';try{const r=await fetch('/api/tools/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({tool:'generate',arg:document.getElementById('prompt').value,arg2:document.getElementById('steps').value.trim()||'80'})});const j=await r.json();out.textContent=j.output||j.error||JSON.stringify(j);st.textContent=j.ok?'Готово':'Ошибка';}catch(e){out.textContent=String(e);st.textContent='Ошибка запроса';}btn.disabled=false;};
+</script></body></html>

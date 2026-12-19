@@ -1,0 +1,17 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>neiro_serve · neiro tools</title>
+<style>body{margin:0;font:15px/1.45 system-ui,sans-serif;background:#0f1115;color:#e7eaf0}.wrap{max-width:980px;margin:0 auto;padding:18px}.card{background:#171a21;border:1px solid #2a2f3a;border-radius:12px;padding:16px;margin-top:12px}a{color:#9ec1ff}pre{background:#0b0d12;border:1px solid #2a2f3a;border-radius:10px;padding:12px;overflow:auto;white-space:pre-wrap}code{font-family:ui-monospace,monospace}.muted{color:#9aa3b2}ul{margin:8px 0 0 18px}</style>
+</head><body><div class="wrap">
+  <div><a href="/tools">← Инструменты</a> · <a href="/">Чат</a></div>
+  <h1>Сервер neiro_serve</h1>
+  <div class="muted">Ollama-совместимый HTTP-сервер для своей модели neiromantik: чат UI, API <code>/api/tags</code>, <code>/api/version</code>, <code>/api/generate</code>, <code>/api/chat</code> и раздел «Инструменты». Чистый neiro, без внешних зависимостей.</div>
+  <div class="card"><h3>Консольная команда</h3><pre>NEIROMANTIK_MODEL_DIR=kokan/weights/neiromantik-pd/best ./ni tools/neiro_serve.nr [port]</pre>
+  <p class="muted">Переменные окружения: <code>NEIROMANTIK_MODEL_DIR</code>, <code>NEIRO_NI</code>, <code>NEIRO_OLLAMA_MODEL</code>, <code>NEIRO_OLLAMA_PORT</code>, <code>NEIROMANTIK_STEPS/TEMP/TOP_K/TOP_P/SEED</code>.</p></div>
+  <div class="card"><h3>Маршруты</h3><ul>
+    <li><code>GET /</code> — веб-чат</li>
+    <li><code>GET /tools</code>, <code>GET /tools/&lt;id&gt;</code> — веб-инструменты</li>
+    <li><code>POST /api/tools/run</code> — запуск поддерживаемых инструментов</li>
+    <li><code>GET /api/tags</code>, <code>GET /api/version</code>, <code>POST /api/generate</code>, <code>POST /api/chat</code> — Ollama-совместимый API</li>
+  </ul></div>
+  <div class="card"><h3>Веб-запуск</h3><p class="muted">Этот сервер уже запущен (вы на его странице). Запуск из веба не требуется; управление — из консоли (старт/остановка процесса).</p></div>
+</div></body></html>

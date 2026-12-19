@@ -1,0 +1,15 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аппаратный профиль · neiro tools</title>
+<style>body{margin:0;font:15px/1.45 system-ui,sans-serif;background:#0f1115;color:#e7eaf0}.wrap{max-width:980px;margin:0 auto;padding:18px}.card{background:#171a21;border:1px solid #2a2f3a;border-radius:12px;padding:16px;margin-top:12px}a{color:#9ec1ff}pre{background:#0b0d12;border:1px solid #2a2f3a;border-radius:10px;padding:12px;overflow:auto;white-space:pre-wrap}button{margin-top:10px;padding:8px 14px;border-radius:8px;border:1px solid #35507a;background:#22324a;color:#e7eaf0;cursor:pointer}button:disabled{opacity:.5}.muted{color:#9aa3b2}</style>
+</head><body><div class="wrap">
+  <div><a href="/tools">← Инструменты</a> · <a href="/">Чат</a></div>
+  <h1>Аппаратный профиль (hw)</h1>
+  <div class="muted">Модель CPU, P/E/SMT, кэш, RAM, governor, GPU/VRAM/драйвер/CUDA, affinity/cgroup, AVX2/AVX-512, effective.</div>
+  <div class="card"><h3>Консольная команда</h3><pre>sh tools/hw.sh
+# или: make hw</pre></div>
+  <div class="card"><h3>Веб-запуск</h3><button id="run">Запустить</button><p class="muted" id="st"></p><pre id="out">(вывод появится здесь)</pre></div>
+</div>
+<script>
+const out=document.getElementById('out'),st=document.getElementById('st'),btn=document.getElementById('run');
+btn.onclick=async()=>{btn.disabled=true;st.textContent='Выполняется…';out.textContent='';try{const r=await fetch('/api/tools/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({tool:'hw'})});const j=await r.json();out.textContent=j.output||j.error||JSON.stringify(j);st.textContent=j.ok?'Готово':'Ошибка';}catch(e){out.textContent=String(e);st.textContent='Ошибка запроса';}btn.disabled=false;};
+</script></body></html>
