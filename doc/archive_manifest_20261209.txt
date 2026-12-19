@@ -1,0 +1,117 @@
+ХОЛОДНЫЙ АРХИВ-КАРАНТИН ЧИСТКИ 2026-12-09
+==========================================
+
+Критерии отбора: doc/archive_cleanup_20261209.md (в репозитории).
+Статус: untracked, исключён из git через .git/info/exclude, в релизы (make release) не входит.
+Дата составления: 2026-12-11.
+Составил: воркер big-pickle, сессия OpenCode.
+
+ВАЖНО
+-----
+- Веса (kokan/weights/*, включая book2/book3*/task*/x13/v0.x) и старые прогоны (kokan/runs/*) —
+  ЕДИНСТВЕННЫЕ копии. НЕ УДАЛЯТЬ без явного решения пользователя.
+  Статус на 2026-12-11: решение ожидается.
+- tmp/Itar.rar — личный файл пользователя, НЕ ТРОГАТЬ.
+
+СВОДКА ПО РАЗМЕРАМ
+------------------
+archives/20261209/Big_Pickle   4,0K
+archives/20261209/dubli        12M
+archives/20261209/kokan        21G
+  - kokan/runs                 16G
+  - kokan/weights              5,1G
+archives/20261209/tmp          4,5G
+
+РАЗДЕЛЫ (полные списки имён)
+----------------------------
+
+[Big_Pickle]  (4,0K)
+  (пустой раздел / служебная метка; содержимое не перечислено отдельно)
+
+[dubli]  (12M)
+  20261116_041512
+  20261116_043357
+  20261117_164732
+  neiro-nano-max.pre_pd_20261120_062418.tar.gz
+  neiro-nano-max.pre_pd_20261120_062418.tar.gz.sha256
+
+[kokan/runs]  (16G)  — старые прогоны обучения (единственные копии)
+  lm_pass_reverify_20261204
+  longctx0_soupg_diag
+  longctx512_soupg_v1
+  longctx512_stageB_v1
+  longctx_c0_block4wh_lowlr_v1
+  longctx_c0_block4wh_v1
+  longctx_c0_lowlr_v1
+  longctx_c0_needle_v1
+  longctx_c0_pponly_v1
+  longctx_c0_replay_v1
+  longctx_c0_replay_v2
+  longctx_c0_replay_v3
+  longctx_c0_whonly_v1
+  longctx_c128_stageD_v1
+  longctx_c256_stageE_v1
+  longctx_c512_stageF_v1
+  longctx_c64_replay_v1
+  longctx_c64_stageC_v1
+  longctx_ctl_tasks_lr1e3_v1
+  longctx_d0_whonly_ansonly_v1
+  longctx_d0_whonly_lr1e3_v1
+  longctx_replay_v1
+  memory_qa_lora_wh_lr1e3_v1
+  memory_qa_mix_b4wh_lr1e3_v1
+  memory_qa_whonly_lr1e3_v1
+  v5_books_v1
+
+[kokan/weights]  (5,1G)  — веса моделей (единственные копии)
+  neiro-nano-1.5-book2
+  neiro-nano-1.5-book2-task
+  neiro-nano-1.5-book3a-dialog
+  neiro-nano-1.5-book3a-enru
+  neiro-nano-1.5-book3a-math
+  neiro-nano-1.5-book3-dialog
+  neiro-nano-1.5-book3-math
+  neiro-nano-1.5-book3-w128
+  neiro-nano-1.5-longctx
+  neiro-nano-1.5-longctx2
+  neiro-nano-1.5-task
+  neiro-nano-1.5-task2
+  neiro-nano-1.5-task3
+  neiro-nano-1.5-task4
+  neiro-nano-1.5-task5
+  neiro-nano-1.5-task6
+  neiro-nano-1.5-task7
+  neiro-nano-1-all
+  neiro-nano-1-last
+  neiro-nano-chat
+  neiro-nano-math
+  neiro-nano-v0.1
+  neiro-nano-v0.10
+  neiro-nano-v0.3
+  neiro-nano-v0.4
+  neiro-nano-v0.5
+  neiro-nano-v0.6
+  neiro-nano-v0.7
+  neiro-nano-v0.8
+  neiro-nano-v0.9
+  neiro-nano-x13
+  neiro-nano-x1-wd1e-3-2700
+  neiro-nano-x1-wd1e-3-900
+
+[tmp]  (4,5G)
+  Itar.rar                      4,0G  — ЛИЧНЫЙ ФАЙЛ ПОЛЬЗОВАТЕЛЯ, НЕ ТРОГАТЬ
+  weights_archive.tar.gz        492M
+
+ИНСТРУКЦИИ ВОССТАНОВЛЕНИЯ
+------------------------
+Возврат прогона:
+  mv archives/20261209/kokan/runs/<name> kokan/runs/
+
+Возврат весов:
+  mv archives/20261209/kokan/weights/<name> kokan/weights/
+
+Возврат файла из tmp/dubli (по аналогии):
+  mv archives/20261209/tmp/<name> <целевой_путь>
+  mv archives/20261209/dubli/<name> <целевой_путь>
+
+Перед перемещением убедиться, что целевой каталог существует и имя не конфликтует.
