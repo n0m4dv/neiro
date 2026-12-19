@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36596539/README.md)
 # neiro — свободный язык для обучения нейросетей
 
 **neiro** — маленький, прозрачный и полностью свободный язык для обучения
