@@ -1,0 +1,1 @@
+name=neiro-nano\nv=0.002.0002\narch=2block-ffn\nT=128\nD=128\nDff=256\nV=215\nepoch_run=1910\nbest_epoch=1910\nresume=1\nload_dir=kokan/weights/neiro-nano-v02-candidate3/best\nloss=0.035959\nval_loss=0.040568\nacc=0.985386\nval_acc=0.985539\nppl=1.041402\neta0=0.005000\nmomentum=0.900000\ngrad_clip=1.000000\nwd=0.000000\ntrain_windows=425\nval_windows=47\nni_version=0.6.7.2\n

@@ -1,0 +1,1 @@
+name=neiromantik-1\narch=4block-ffn\ntok=bpe-ids\n\nbest_epoch=87\nepoch=87\nval_loss=1879472.745097\npick=best\n
